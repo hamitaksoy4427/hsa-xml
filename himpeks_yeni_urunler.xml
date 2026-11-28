@@ -1,0 +1,3473 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urunler>
+  <urun>
+    <stok_kodu>HMPX-SKF-VKPC88865</stok_kodu>
+    <kaynak_kodu>SKF-VKPC88865</kaynak_kodu>
+    <urun_adi>Devirdaim Pompası (VKPC88865)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>4100</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>120984</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-BDX BK21 2A097 FA</stok_kodu>
+    <kaynak_kodu>BDX BK21 2A097 FA</kaynak_kodu>
+    <urun_adi>Ford Transit Custom Arka Fren Diski 2012+ (Önden Çeker, Çap 288 mm, Takım) (BK21 2A097 FA)</urun_adi>
+    <uretici_kodu>563126B</uretici_kodu>
+    <satis_fiyati>3300</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>2</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>2</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>213336</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/BDX_BK21_2A097_FA.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-CNR 2T14 2A225 AA</stok_kodu>
+    <kaynak_kodu>CNR 2T14 2A225 AA</kaynak_kodu>
+    <urun_adi>Ford Connect Arka Fren Yay Takımı 2002+ (4 Parça) (2T14 2A225 AA)</urun_adi>
+    <uretici_kodu>C 002</uretici_kodu>
+    <satis_fiyati>100</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>1</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>1</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>214268</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-CNR C 021</stok_kodu>
+    <kaynak_kodu>CNR C 021</kaynak_kodu>
+    <urun_adi>Ford Transit Arka Kaliper Gergi Yayı Sol 2006+ (V347) (C 021)</urun_adi>
+    <uretici_kodu>C 021</uretici_kodu>
+    <satis_fiyati>100</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>20</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>20</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>214382</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-CNR C 640</stok_kodu>
+    <kaynak_kodu>CNR C 640</kaynak_kodu>
+    <urun_adi>Ford Transit Tavan Anteni 1993+ (Komple Tesisatlı, T12-T15) (C 640)</urun_adi>
+    <uretici_kodu>C 640</uretici_kodu>
+    <satis_fiyati>800</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>10</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>214414</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-CNR XW4X 9A307 BB</stok_kodu>
+    <kaynak_kodu>CNR XW4X 9A307 BB</kaynak_kodu>
+    <urun_adi>Ford Transit Yakıt Depo Şamandırası Tutucu Somunu 2001+ (V184) (XW4X 9A307 BB)</urun_adi>
+    <uretici_kodu>C 506</uretici_kodu>
+    <satis_fiyati>200</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>14</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>14</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>214479</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/CNR_XW4X_9A307_BB.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-CNR YC15 17666 AA</stok_kodu>
+    <kaynak_kodu>CNR YC15 17666 AA</kaynak_kodu>
+    <urun_adi>Ford Transit Cam Su Fıskiye Memesi 2001+ (V184) (YC15 17666 AA)</urun_adi>
+    <uretici_kodu>C 280</uretici_kodu>
+    <satis_fiyati>100</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>50</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>50</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>214481</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/CNR_YC15_17666_AA.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-YC15 V27936 AK</stok_kodu>
+    <kaynak_kodu>YC15 V27936 AK</kaynak_kodu>
+    <urun_adi>Ford Transit Yakıt Depo Doldurma Borusu Yuvası 2001+ (YC15 V27936 AK)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>1800</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>4</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>4</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>245711</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-89FB 10884 AA</stok_kodu>
+    <kaynak_kodu>89FB 10884 AA</kaynak_kodu>
+    <urun_adi>Ford Escort / Fiesta Hararet Müşürü 1991+ (Yeşil) (89FB 10884 AA)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>1400</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>5</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>5</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>255034</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/89FB_10884_AA.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-EXP GMB1304</stok_kodu>
+    <kaynak_kodu>EXP GMB1304</kaynak_kodu>
+    <urun_adi>Ford Transit Diferansiyel Kiti (T-15, DK-2304) (GMB1304)</urun_adi>
+    <uretici_kodu>DK2304</uretici_kodu>
+    <satis_fiyati>4500</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>5</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>5</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>215915</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-TWM XS61 6P082 CA</stok_kodu>
+    <kaynak_kodu>TWM XS61 6P082 CA</kaynak_kodu>
+    <urun_adi>Ford Şanzıman Takozu Alt (XS61 6P082 CA)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>1400</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>1</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>1</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>222225</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HOE 90GG 17K478 BA</stok_kodu>
+    <kaynak_kodu>HOE 90GG 17K478 BA</kaynak_kodu>
+    <urun_adi>Ford Granada Silecek Kolu 1990+ (Zaman Ayarlı) (90GG 17K478 BA)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>1800</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>1</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>1</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>224884</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/HOE_90GG_17K478_BA.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 8A61 17618 AF</stok_kodu>
+    <kaynak_kodu>HMP 8A61 17618 AF</kaynak_kodu>
+    <urun_adi>Ford Fiesta Silecek Su Deposu 2008+ (8A61 17618 AF)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>1400</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>11</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>11</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>225460</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/HMP_8A61_17618_AF.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP CC11 4826 AA</stok_kodu>
+    <kaynak_kodu>HMP CC11 4826 AA</kaynak_kodu>
+    <urun_adi>Ford Transit Şaft Askı Takozu 1992+ (Kaçık Merkezli 30 mm, T12-T15-V184-V347) (CC11 4826 AA)</urun_adi>
+    <uretici_kodu>ZS0584B - ARN38701</uretici_kodu>
+    <satis_fiyati>1100</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>300</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>300</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>228691</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/HMP_CC11_4826_AA.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-BK3Q 6K682 DA</stok_kodu>
+    <kaynak_kodu>BK3Q 6K682 DA</kaynak_kodu>
+    <urun_adi>Ford Transit Turbo Şarj Komple 2011+ (155 PS) (BK3Q 6K682 DA)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>62800</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>1</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>1</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>241134</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/BK3Q_6K682_DA.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-1609525680</stok_kodu>
+    <kaynak_kodu>1609525680</kaynak_kodu>
+    <urun_adi>Ford Focus / C-Max Triger Seti + Devirdaim 2004+ (1.6 TDCi Euro4, Takım) (1609525680)</urun_adi>
+    <uretici_kodu>1609525680</uretici_kodu>
+    <satis_fiyati>12800</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>3</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>3</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>244120</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-1608940680</stok_kodu>
+    <kaynak_kodu>1608940680</kaynak_kodu>
+    <urun_adi>Ford Fiesta / Focus / Courier Ön Krank Keçesi 2002+ (1.4/1.5/1.6 TDCi - HDi) (1608940680)</urun_adi>
+    <uretici_kodu>1608940680</uretici_kodu>
+    <satis_fiyati>1800</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>1</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>1</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>246347</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-EY16 5K952 AC</stok_kodu>
+    <kaynak_kodu>EY16 5K952 AC</kaynak_kodu>
+    <urun_adi>Ford Courier Arka Travers Komple 2014+ (EY16 5K952 AC)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>31100</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>10</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>268002</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/EY16_5K952_AC.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 565807050</stok_kodu>
+    <kaynak_kodu>HMP 565807050</kaynak_kodu>
+    <urun_adi>Skoda Kodiaq Ön Tampon Bağlantı Braketi Sağ 2016+ (565807050)</urun_adi>
+    <uretici_kodu>KL-12-032-R - ML-F-110R</uretici_kodu>
+    <satis_fiyati>1000</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>257272</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5E0807217A</stok_kodu>
+    <kaynak_kodu>HMP 5E0807217A</kaynak_kodu>
+    <urun_adi>Skoda Octavia Ön Tampon 2013-2016 (Panjurlu, Far Yıkamalı, Sensörsüz) (5E0807217A)</urun_adi>
+    <uretici_kodu>KL-03-005 A WITH WASHER HOLE - ML-A-321</uretici_kodu>
+    <satis_fiyati>7000</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>257300</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 565807049</stok_kodu>
+    <kaynak_kodu>HMP 565807049</kaynak_kodu>
+    <urun_adi>Skoda Kodiaq Ön Tampon Bağlantı Braketi Sol 2016+ (565807049)</urun_adi>
+    <uretici_kodu>KL-12-032-L - ML-F-110L</uretici_kodu>
+    <satis_fiyati>1000</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>257343</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5E0853761C</stok_kodu>
+    <kaynak_kodu>HMP 5E0853761C</kaynak_kodu>
+    <urun_adi>Skoda Octavia Ön Panjur Çerçevesi 2017-2021 (Nikelaj) (5E0853761C)</urun_adi>
+    <uretici_kodu>KL-03-015 - ML-A-411</uretici_kodu>
+    <satis_fiyati>1900</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>257403</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 6V0853677 9B9</stok_kodu>
+    <kaynak_kodu>HMP 6V0853677 9B9</kaynak_kodu>
+    <urun_adi>Skoda Fabia Ön Tampon Orta Izgara 2015-2021 (6V0853677 9B9)</urun_adi>
+    <uretici_kodu>KL-07-006-M - ML-D-305</uretici_kodu>
+    <satis_fiyati>1200</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>257507</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5E0807217.</stok_kodu>
+    <kaynak_kodu>HMP 5E0807217.</kaynak_kodu>
+    <urun_adi>Skoda Octavia Ön Tampon 2013-2016 (Panjurlu, Far Yıkamasız, Sensörsüz) (5E0807217)</urun_adi>
+    <uretici_kodu>KL-03-005 A WITHOUT  WASHER HOLE - ML-A-320</uretici_kodu>
+    <satis_fiyati>6500</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>257551</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 562807221A</stok_kodu>
+    <kaynak_kodu>HMP 562807221A</kaynak_kodu>
+    <urun_adi>Skoda Kodiaq Ön Tampon 2016+ (Far Yıkamalı) (562807221A)</urun_adi>
+    <uretici_kodu>KL-12-002-2 - ML-F-111</uretici_kodu>
+    <satis_fiyati>7400</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>257619</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-DKR DK1172</stok_kodu>
+    <kaynak_kodu>DKR DK1172</kaynak_kodu>
+    <urun_adi>Volkswagen Golf 4 Vites Körüğü (DK1172)</urun_adi>
+    <uretici_kodu>DK1172</uretici_kodu>
+    <satis_fiyati>200</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>5</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>5</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>268343</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/DKR_DK1172.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-1713.83</stok_kodu>
+    <kaynak_kodu>1713.83</kaynak_kodu>
+    <urun_adi>Peugeot Partner Tepee / 2008 / 307 / 508 Egzoz Kelepçesi (1.6 HDi) (1713.83)</urun_adi>
+    <uretici_kodu>1713.83</uretici_kodu>
+    <satis_fiyati>1400</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>269219</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP PBM51 F50209 HA</stok_kodu>
+    <kaynak_kodu>HMP PBM51 F50209 HA</kaynak_kodu>
+    <urun_adi>Ford Tavan Sacı (Sunrooflu) (PBM51 F50209 HA)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>17800</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>2</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>2</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>270552</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/HMP_PBM51_F50209_HA.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-3522.92</stok_kodu>
+    <kaynak_kodu>3522.92</kaynak_kodu>
+    <urun_adi>Peugeot / Citroen Bağlantı Somunu (3522.92)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>400</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>400392</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-FT76001601R00</stok_kodu>
+    <kaynak_kodu>FT76001601R00</kaynak_kodu>
+    <urun_adi>Fiat Ducato Ön Çamurluk Sağ 1994+ (FT76001601R00)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>1600</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>2</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>2</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>405529</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-8V21 7540 HA</stok_kodu>
+    <kaynak_kodu>8V21 7540 HA</kaynak_kodu>
+    <urun_adi>Ford Courier / Fiesta Debriyaj Komplesi 2008+ (1.4/1.5/1.6 TDCi) (8V21 7540 HA)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>16300</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>134</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>134</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>407455</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-SKF-VKPC84205</stok_kodu>
+    <kaynak_kodu>SKF-VKPC84205</kaynak_kodu>
+    <urun_adi>Ford Escort Devirdaim 1981+ (1.1) (VKPC84205)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>2000</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>1</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>1</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>393686</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-RNZ-61-10235-00</stok_kodu>
+    <kaynak_kodu>RNZ-61-10235-00</kaynak_kodu>
+    <urun_adi>Ford Mustang Silindir Kapak Contası 2015+ (2.3 EcoBoost) (61-10235-00)</urun_adi>
+    <uretici_kodu>61-10235-00</uretici_kodu>
+    <satis_fiyati>4300</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>395711</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-VLM FR 8810D</stok_kodu>
+    <kaynak_kodu>VLM FR 8810D</kaynak_kodu>
+    <urun_adi>Ford Transit Debriyaj Balatası (Oynar Göbek, T12-T15) (92VB 7550 FC)</urun_adi>
+    <uretici_kodu>92VB 7550 FC</uretici_kodu>
+    <satis_fiyati>2300</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>4</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>4</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>396379</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-RNZ-61-10303-00</stok_kodu>
+    <kaynak_kodu>RNZ-61-10303-00</kaynak_kodu>
+    <urun_adi>Silindir Kapak Contası (61-10303-00)</urun_adi>
+    <uretici_kodu>61-10303-00</uretici_kodu>
+    <satis_fiyati>3500</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>420217</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-RNZ-81-23113-00</stok_kodu>
+    <kaynak_kodu>RNZ-81-23113-00</kaynak_kodu>
+    <urun_adi>Arka Krank Keçesi (81-23113-00)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>900</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>420748</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-SAC-3182600269</stok_kodu>
+    <kaynak_kodu>SAC-3182600269</kaynak_kodu>
+    <urun_adi>Ford Courier / Focus Hidrolik Debriyaj Bilyası 2018+ (3182600269)</urun_adi>
+    <uretici_kodu>3182600269</uretici_kodu>
+    <satis_fiyati>4400</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>33</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>33</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>510205</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 565853665C</stok_kodu>
+    <kaynak_kodu>HMP 565853665C</kaynak_kodu>
+    <urun_adi>Skoda Kodiaq Ön Tampon Panjur Kapakları 2016-2021 (565853665C)</urun_adi>
+    <uretici_kodu>KL-12-031</uretici_kodu>
+    <satis_fiyati>200</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>521603</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 3V0807723</stok_kodu>
+    <kaynak_kodu>HMP 3V0807723</kaynak_kodu>
+    <urun_adi>Skoda Superb Panjur Braketi Sol 2019+ (3V0807723)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>1100</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>523876</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 3V0807724</stok_kodu>
+    <kaynak_kodu>HMP 3V0807724</kaynak_kodu>
+    <urun_adi>Skoda Superb Panjur Braketi Sağ 2019+ (3V0807724)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>1100</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>523877</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 3V0853653G FOD</stok_kodu>
+    <kaynak_kodu>HMP 3V0853653G FOD</kaynak_kodu>
+    <urun_adi>Skoda Superb Ön Panjur 2019+ (3V0853653G FOD)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>6200</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>523878</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 3V0853761B 2ZZ</stok_kodu>
+    <kaynak_kodu>HMP 3V0853761B 2ZZ</kaynak_kodu>
+    <urun_adi>Skoda Superb Ön Panjur Çerçevesi 2019+ (Krom) (3V0853761B 2ZZ)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>2200</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>523879</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 565807367C</stok_kodu>
+    <kaynak_kodu>HMP 565807367C</kaynak_kodu>
+    <urun_adi>Skoda Kodiaq Sis Far Kapağı Sol 2022+ (565807367C)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>1200</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>523880</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 565807368C</stok_kodu>
+    <kaynak_kodu>HMP 565807368C</kaynak_kodu>
+    <urun_adi>Skoda Kodiaq Sis Far Kapağı Sağ 2022+ (565807368C)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>1200</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>523881</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 565853653J</stok_kodu>
+    <kaynak_kodu>HMP 565853653J</kaynak_kodu>
+    <urun_adi>Skoda Kodiaq Ön Panjur 2022+ (Nikelajlı) (565853653J)</urun_adi>
+    <uretici_kodu>KL-12-034</uretici_kodu>
+    <satis_fiyati>6300</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>523883</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 565853677C</stok_kodu>
+    <kaynak_kodu>HMP 565853677C</kaynak_kodu>
+    <urun_adi>Skoda Kodiaq Orta Panjur 2017-2022 (565853677C)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>2800</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>523885</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5E7945105</stok_kodu>
+    <kaynak_kodu>HMP 5E7945105</kaynak_kodu>
+    <urun_adi>Skoda Octavia Reflektör Sol 2020+ (5E7945105)</urun_adi>
+    <uretici_kodu>KL-04-012-L</uretici_kodu>
+    <satis_fiyati>900</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>523893</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5E7945106</stok_kodu>
+    <kaynak_kodu>HMP 5E7945106</kaynak_kodu>
+    <urun_adi>Skoda Octavia Reflektör Sağ 2020+ (5E7945106)</urun_adi>
+    <uretici_kodu>KL-04-012-R</uretici_kodu>
+    <satis_fiyati>900</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>523894</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 6V0853665A</stok_kodu>
+    <kaynak_kodu>HMP 6V0853665A</kaynak_kodu>
+    <urun_adi>Skoda Fabia Sis Far Kapağı Sol 2018+ (6V0853665A)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>300</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>523900</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 6V0853666A</stok_kodu>
+    <kaynak_kodu>HMP 6V0853666A</kaynak_kodu>
+    <urun_adi>Skoda Fabia Sis Far Kapağı Sağ 2018+ (6V0853666A)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>300</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>523901</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 6V0853677E</stok_kodu>
+    <kaynak_kodu>HMP 6V0853677E</kaynak_kodu>
+    <urun_adi>Skoda Fabia Orta Panjur 2018+ (6V0853677E)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>1900</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>523902</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 6V0853761A 2ZZ</stok_kodu>
+    <kaynak_kodu>HMP 6V0853761A 2ZZ</kaynak_kodu>
+    <urun_adi>Skoda Fabia Ön Panjur Çerçevesi 2018+ (Nikelaj) (6V0853761A 2ZZ)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>2100</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>523903</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-1920.NN</stok_kodu>
+    <kaynak_kodu>1920.NN</kaynak_kodu>
+    <urun_adi>Peugeot / Citroen Conta (1920.NN)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>900</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>607205</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-C1BG 6006 FB</stok_kodu>
+    <kaynak_kodu>C1BG 6006 FB</kaynak_kodu>
+    <urun_adi>Ford Focus / Fiesta Motor Komple Servis (1.0 EcoBoost) (C1BG 6006 FB)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>317200</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>1</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>1</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1044935</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/C1BG_6006_FB.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-ORS IFR150062</stok_kodu>
+    <kaynak_kodu>ORS IFR150062</kaynak_kodu>
+    <urun_adi>Ford Connect İntercooler Radyatörü 2002+ (1.8 Duratorq TDCi 75-90 PS, Brazing) (IFR150062)</urun_adi>
+    <uretici_kodu>IFR150062</uretici_kodu>
+    <satis_fiyati>5200</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046603</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-ORS IFR504050</stok_kodu>
+    <kaynak_kodu>ORS IFR504050</kaynak_kodu>
+    <urun_adi>Ford Fiesta / Fusion İntercooler Radyatörü 2004+ (1.6 Duratorq TDCi 90 PS, Brazing) (IFR504050)</urun_adi>
+    <uretici_kodu>IFR504050</uretici_kodu>
+    <satis_fiyati>6300</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046607</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-ORS IFR507062</stok_kodu>
+    <kaynak_kodu>ORS IFR507062</kaynak_kodu>
+    <urun_adi>Ford Focus / C-Max İntercooler Radyatörü 2012+ (1.0 EcoBoost, Brazing) (IFR507062)</urun_adi>
+    <uretici_kodu>IFR507062</uretici_kodu>
+    <satis_fiyati>8900</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046608</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-ORS IFR509040</stok_kodu>
+    <kaynak_kodu>ORS IFR509040</kaynak_kodu>
+    <urun_adi>Ford Mondeo İntercooler Radyatörü 2008+ (2.0 Duratorq TDCi, Brazing) (IFR509040)</urun_adi>
+    <uretici_kodu>IFR509040</uretici_kodu>
+    <satis_fiyati>8500</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046609</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-MGT 300704018900</stok_kodu>
+    <kaynak_kodu>MGT 300704018900</kaynak_kodu>
+    <urun_adi>Ford Escort / Fiesta Ön Fren Diski 1992-2002 (240 mm, Takım) (300704018900)</urun_adi>
+    <uretici_kodu>300704018900</uretici_kodu>
+    <satis_fiyati>2500</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>101</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>101</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046656</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/MGT_300704018900.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-MGT 300704001100</stok_kodu>
+    <kaynak_kodu>MGT 300704001100</kaynak_kodu>
+    <urun_adi>Ford Transit Ön Fren Diski 2001-2006 (V184, Takım) (300704001100)</urun_adi>
+    <uretici_kodu>300704001100</uretici_kodu>
+    <satis_fiyati>4300</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>80</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>80</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046657</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-ROOT 141248</stok_kodu>
+    <kaynak_kodu>ROOT 141248</kaynak_kodu>
+    <urun_adi>Ford Transit Ön Kapı Alt Marşpiyel Kaplaması Sol 2014+ (V363) (141248)</urun_adi>
+    <uretici_kodu>141248</uretici_kodu>
+    <satis_fiyati>1700</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046818</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-ROOT 141249</stok_kodu>
+    <kaynak_kodu>ROOT 141249</kaynak_kodu>
+    <urun_adi>Ford Transit Ön Kapı Alt Marşpiyel Kaplaması Sağ 2014+ (V363) (141249)</urun_adi>
+    <uretici_kodu>141249</uretici_kodu>
+    <satis_fiyati>1700</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046819</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 2Q0907511F</stok_kodu>
+    <kaynak_kodu>HMP 2Q0907511F</kaynak_kodu>
+    <urun_adi>Volkswagen Golf 5 / Golf 6 / Jetta / Passat / Caddy / Tiguan Klima Ayar Motoru 2004+ (Audi A3, Seat Leon, Skoda Octavia Uyumlu) (2Q0907511F)</urun_adi>
+    <uretici_kodu>VW0983</uretici_kodu>
+    <satis_fiyati>1000</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046821</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 1K1907511E</stok_kodu>
+    <kaynak_kodu>HMP 1K1907511E</kaynak_kodu>
+    <urun_adi>Volkswagen Golf 5 / Golf 6 / Jetta / Passat / Caddy / Tiguan Klima Ayar Motoru 2004+ (Audi A3, Seat Leon, Skoda Octavia Uyumlu) (1K1907511E)</urun_adi>
+    <uretici_kodu>AD0914</uretici_kodu>
+    <satis_fiyati>1000</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046822</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP BK21 6C646 AF-S</stok_kodu>
+    <kaynak_kodu>HMP BK21 6C646 AF-S</kaynak_kodu>
+    <urun_adi>Ford Transit Turbo Hortumu (Silikon Takım, V362) (BK21 6C646 AF)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>3400</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>10</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046823</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/HMP_BK21_6C646_AF_S.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP KK31 6F073 CD-S</stok_kodu>
+    <kaynak_kodu>HMP KK31 6F073 CD-S</kaynak_kodu>
+    <urun_adi>Ford Transit İntercooler Hortumu 2019+ (2.0) (KK31 6F073 CD)</urun_adi>
+    <uretici_kodu>KK31 6F073 CD-S</uretici_kodu>
+    <satis_fiyati>1400</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046824</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP AG91 6K863 AB-S</stok_kodu>
+    <kaynak_kodu>HMP AG91 6K863 AB-S</kaynak_kodu>
+    <urun_adi>Ford Galaxy / Mondeo / S-Max İntercooler Hortumu (Silikon) (AG91 6K863 AB)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>2100</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>10</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046825</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/HMP_AG91_6K863_AB_S.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP KK31 6F073 CB-S</stok_kodu>
+    <kaynak_kodu>HMP KK31 6F073 CB-S</kaynak_kodu>
+    <urun_adi>Ford Transit İntercooler Hortumu 2019+ (2.0, Silikon) (KK31 6F073 CB)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>1400</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>10</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046826</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/HMP_KK31_6F073_CB_S.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 6M51 6K863 HB-S</stok_kodu>
+    <kaynak_kodu>HMP 6M51 6K863 HB-S</kaynak_kodu>
+    <urun_adi>Ford Focus / C-Max İntercooler Hortumu 2008+ (1.6 TDCi, Silikon) (6M51 6K863 HB)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>1900</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>10</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046827</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/HMP_6M51_6K863_HB_S.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 6C11 6K683 EK-S</stok_kodu>
+    <kaynak_kodu>HMP 6C11 6K683 EK-S</kaynak_kodu>
+    <urun_adi>Ford Transit İntercooler Hortumu 2006-2011 (V347, Silikon Takım) (6C11 6K683 EK)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>3600</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>10</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046828</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/HMP_6C11_6K683_EK_S.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 6C11 6C646 BE-S</stok_kodu>
+    <kaynak_kodu>HMP 6C11 6C646 BE-S</kaynak_kodu>
+    <urun_adi>Ford Transit İntercooler Hortumu 2006+ (V347, 2.2/2.4/3.2 TDCi, Silikon) (6C11 6C646 BE)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>2600</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>10</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046829</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/HMP_6C11_6C646_BE_S.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP AB39 6K683 CG-S</stok_kodu>
+    <kaynak_kodu>HMP AB39 6K683 CG-S</kaynak_kodu>
+    <urun_adi>Ford Ranger İntercooler Hortumu 2011+ (2.2 TDCi, Silikon) (AB39 6K683 CG)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>3600</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>10</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046830</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/HMP_AB39_6K683_CG_S.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP GK21 6C646 AK-S</stok_kodu>
+    <kaynak_kodu>HMP GK21 6C646 AK-S</kaynak_kodu>
+    <urun_adi>Ford Transit Custom İntercooler Hortumu 2016+ (2.0, Büyük, Silikon) (GK21 6C646 AK)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>2400</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>10</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046831</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/HMP_GK21_6C646_AK_S.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-MGT 300704026900</stok_kodu>
+    <kaynak_kodu>MGT 300704026900</kaynak_kodu>
+    <urun_adi>Ford Focus / C-Max Arka Fren Diski 2003+ (280 mm, Takım, Volvo C30 / C70 / S40 / V50 Uyumlu) (300704026900)</urun_adi>
+    <uretici_kodu>300704026900</uretici_kodu>
+    <satis_fiyati>3100</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>16</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>16</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046833</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-MGT 359000606080</stok_kodu>
+    <kaynak_kodu>MGT 359000606080</kaynak_kodu>
+    <urun_adi>Ford Focus / C-Max / Courier Külbütör Kapağı Komple 2011+ (1.5/1.6 TDCi Euro5) (359000606080)</urun_adi>
+    <uretici_kodu>359000606080</uretici_kodu>
+    <satis_fiyati>5300</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>29</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>29</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046834</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP KK2Q 6K682 BC</stok_kodu>
+    <kaynak_kodu>HMP KK2Q 6K682 BC</kaynak_kodu>
+    <urun_adi>Ford Transit Turbo Şarj Komple 2019+ (Önden Çeker FWD) (KK2Q 6K682 BC)</urun_adi>
+    <uretici_kodu>TBS-2273X</uretici_kodu>
+    <satis_fiyati>39300</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046844</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP KK3Q 6K682 BC</stok_kodu>
+    <kaynak_kodu>HMP KK3Q 6K682 BC</kaynak_kodu>
+    <urun_adi>Ford Transit Turbo Şarj Komple 2019+ (KK3Q 6K682 BC)</urun_adi>
+    <uretici_kodu>TBS-2274X</uretici_kodu>
+    <satis_fiyati>39300</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046845</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-ORS BFR007026</stok_kodu>
+    <kaynak_kodu>ORS BFR007026</kaynak_kodu>
+    <urun_adi>Ford Transit Su Radyatörü 1998+ (Turbo, Uzun, 702x358x26, Brazing) (BFR007026)</urun_adi>
+    <uretici_kodu>BFR007026</uretici_kodu>
+    <satis_fiyati>7100</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046905</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HOE JB3Q 9G756 AD</stok_kodu>
+    <kaynak_kodu>HOE JB3Q 9G756 AD</kaynak_kodu>
+    <urun_adi>Ford Ranger Yakıt Enjektör Basınç Sensörü 2020+ (2.0 EcoBlue) (JB3Q 9G756 AD)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>2400</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>9</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>9</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046908</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/HOE_JB3Q_9G756_AD.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-ECO ME3M5Q 8591 F1A</stok_kodu>
+    <kaynak_kodu>ECO ME3M5Q 8591 F1A</kaynak_kodu>
+    <urun_adi>Ford Mondeo / Kuga Devirdaim Komple 2008+ (2.0 TDCi DW10, Citroen C4 / C5 / Jumpy, Peugeot 307 / 407 / 508 Uyumlu) (3M5Q 8591 F1A)</urun_adi>
+    <uretici_kodu>WP0861</uretici_kodu>
+    <satis_fiyati>700</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046914</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP D651-26-15XB</stok_kodu>
+    <kaynak_kodu>HMP D651-26-15XB</kaynak_kodu>
+    <urun_adi>Mazda 2 Arka Teker Bilyası 2008+ (Poyralı) (D651-26-15XB)</urun_adi>
+    <uretici_kodu>D651-26-15XB</uretici_kodu>
+    <satis_fiyati>100</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>56</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>56</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046918</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-EUR-1666659780</stok_kodu>
+    <kaynak_kodu>EUR-1666659780</kaynak_kodu>
+    <urun_adi>Ford Focus Hidrolik Debriyaj Bilyası 2004+ (Benzinli) (1666659780)</urun_adi>
+    <uretici_kodu>1666659780</uretici_kodu>
+    <satis_fiyati>2500</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>10</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046919</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-ONK CM 33187</stok_kodu>
+    <kaynak_kodu>ONK CM 33187</kaynak_kodu>
+    <urun_adi>Ford Transit Custom Arka Salıncak Burcu 2023+ (CM 33187)</urun_adi>
+    <uretici_kodu>CM 33187</uretici_kodu>
+    <satis_fiyati>1700</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>2</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>2</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046922</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 3J0823031</stok_kodu>
+    <kaynak_kodu>HMP 3J0823031</kaynak_kodu>
+    <urun_adi>Volkswagen Passat Kaput 2024-2025 (3J0823031)</urun_adi>
+    <uretici_kodu>SY-VW91-04</uretici_kodu>
+    <satis_fiyati>18900</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046923</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5F0823031B</stok_kodu>
+    <kaynak_kodu>HMP 5F0823031B</kaynak_kodu>
+    <urun_adi>Seat Leon Kaput 2013-2017 (5F0823031B)</urun_adi>
+    <uretici_kodu>SY-ST04-04</uretici_kodu>
+    <satis_fiyati>13700</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046924</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5F0821021E</stok_kodu>
+    <kaynak_kodu>HMP 5F0821021E</kaynak_kodu>
+    <urun_adi>Seat Leon Ön Çamurluk Sol 2013-2020 (5F0821021E)</urun_adi>
+    <uretici_kodu>SY-ST04-05L</uretici_kodu>
+    <satis_fiyati>5300</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046925</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5F0821022E</stok_kodu>
+    <kaynak_kodu>HMP 5F0821022E</kaynak_kodu>
+    <urun_adi>Seat Leon Ön Çamurluk Sağ 2013-2020 (5F0821022E)</urun_adi>
+    <uretici_kodu>SY-ST04-05R</uretici_kodu>
+    <satis_fiyati>5300</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046926</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HOE PZ3Q 9B395 AE</stok_kodu>
+    <kaynak_kodu>HOE PZ3Q 9B395 AE</kaynak_kodu>
+    <urun_adi>Ford Transit Custom Yakıt Enjeksiyon Pompası Komple 2023+ (V710 2.0) (PZ3Q 9B395 AE)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>41600</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046938</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 8W0121207</stok_kodu>
+    <kaynak_kodu>HMP 8W0121207</kaynak_kodu>
+    <urun_adi>Audi A4 / A5 / A6 / A7 / A8 / Q7 / Q8 Fan Motoru Komple 2017-2021 (2.0T) (8W0121207)</urun_adi>
+    <uretici_kodu>82911</uretici_kodu>
+    <satis_fiyati>9100</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>4</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>4</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046941</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 1802471-11-E</stok_kodu>
+    <kaynak_kodu>HMP 1802471-11-E</kaynak_kodu>
+    <urun_adi>Tesla Model Y Far Beyni 2025+ (Juniper) (1802471-11-E)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>5600</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>10</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046964</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/HMP_1802471_11_E.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-ART M003.3635</stok_kodu>
+    <kaynak_kodu>ART M003.3635</kaynak_kodu>
+    <urun_adi>Ford Connect Dış Ayna Sağ 2018+ (Elektrikli, Isıtmalı, Astarlı, Komple) (M003.3635)</urun_adi>
+    <uretici_kodu>M003.3635</uretici_kodu>
+    <satis_fiyati>10700</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1047086</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-ART M003.3634</stok_kodu>
+    <kaynak_kodu>ART M003.3634</kaynak_kodu>
+    <urun_adi>Ford Connect Dış Ayna Sol 2018+ (Elektrikli, Isıtmalı, Astarlı, Komple) (M003.3634)</urun_adi>
+    <uretici_kodu>M003.3634</uretici_kodu>
+    <satis_fiyati>10700</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1047087</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-ART M003.3623</stok_kodu>
+    <kaynak_kodu>ART M003.3623</kaynak_kodu>
+    <urun_adi>Ford Mondeo Dış Ayna Sağ 2014+ (Elektrikli, Astarlı, Isıtmalı, Katlanır, Komple) (M003.3623)</urun_adi>
+    <uretici_kodu>M003.3623</uretici_kodu>
+    <satis_fiyati>10400</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1047088</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-ART M003.3622</stok_kodu>
+    <kaynak_kodu>ART M003.3622</kaynak_kodu>
+    <urun_adi>Ford Mondeo Dış Ayna Sol 2014+ (Elektrikli, Astarlı, Isıtmalı, Katlanır, Komple) (M003.3622)</urun_adi>
+    <uretici_kodu>M003.3622</uretici_kodu>
+    <satis_fiyati>10400</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1047089</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-ART M003.3371</stok_kodu>
+    <kaynak_kodu>ART M003.3371</kaynak_kodu>
+    <urun_adi>Ford Puma Dış Ayna Sağ 2019+ (Elektrikli, Astarlı, Isıtmalı, Katlanır, Kör Nokta, Komple) (M003.3371)</urun_adi>
+    <uretici_kodu>M003.3371</uretici_kodu>
+    <satis_fiyati>15400</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1047090</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-ART M003.3372</stok_kodu>
+    <kaynak_kodu>ART M003.3372</kaynak_kodu>
+    <urun_adi>Ford Puma Dış Ayna Sol 2019+ (Elektrikli, Astarlı, Isıtmalı, Katlanır, Kör Nokta, Komple) (M003.3372)</urun_adi>
+    <uretici_kodu>M003.3372</uretici_kodu>
+    <satis_fiyati>15400</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1047091</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-ART M006.6023</stok_kodu>
+    <kaynak_kodu>ART M006.6023</kaynak_kodu>
+    <urun_adi>Ford Connect / Volkswagen Caddy Dış Ayna Sağ 2022+ (Elektrikli, Isıtmalı, Katlanır, Siyah, Komple) (M006.6023)</urun_adi>
+    <uretici_kodu>M006.6023</uretici_kodu>
+    <satis_fiyati>11000</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1047092</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-ART M006.6024</stok_kodu>
+    <kaynak_kodu>ART M006.6024</kaynak_kodu>
+    <urun_adi>Ford Connect / Volkswagen Caddy Dış Ayna Sol 2022+ (Elektrikli, Isıtmalı, Katlanır, Siyah, Komple) (M006.6024)</urun_adi>
+    <uretici_kodu>M006.6024</uretici_kodu>
+    <satis_fiyati>11000</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1047093</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-ONK CM 35151</stok_kodu>
+    <kaynak_kodu>ONK CM 35151</kaynak_kodu>
+    <urun_adi>Ford Puma Motor Takozu Komple 2020+ (1.0 EcoBoost, 7 Vites Otomatik) (CM 35151)</urun_adi>
+    <uretici_kodu>CM 35151</uretici_kodu>
+    <satis_fiyati>3800</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1047157</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-ONK CM 35120</stok_kodu>
+    <kaynak_kodu>ONK CM 35120</kaynak_kodu>
+    <urun_adi>Ford Fiesta / Puma Motor Takozu Komple 2020+ (1.0 EcoBoost, 6 Vites Manuel) (CM 35120)</urun_adi>
+    <uretici_kodu>CM 35120</uretici_kodu>
+    <satis_fiyati>3500</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1047158</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-ONK CM 31200</stok_kodu>
+    <kaynak_kodu>ONK CM 31200</kaynak_kodu>
+    <urun_adi>Ford Focus / C-Max / Courier Eksantrik Kayış Kapağı 2011+ (1.6 TDCi) (CM 31200)</urun_adi>
+    <uretici_kodu>CM 31200</uretici_kodu>
+    <satis_fiyati>1200</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1047159</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-ONK CM 31201</stok_kodu>
+    <kaynak_kodu>ONK CM 31201</kaynak_kodu>
+    <urun_adi>Ford Focus / C-Max / Courier Eksantrik Kayış Kapağı 2015+ (1.5 Duratorq TDCi) (CM 31201)</urun_adi>
+    <uretici_kodu>CM 31201</uretici_kodu>
+    <satis_fiyati>1400</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1047160</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP ET76 16C657 AA</stok_kodu>
+    <kaynak_kodu>HMP ET76 16C657 AA</kaynak_kodu>
+    <urun_adi>Ford Courier Kaput Açma Mandalı 2014-2018 (Telli, Kısa) (ET76 16C657 AA)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>500</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1047163</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP JT76 16C657 AB</stok_kodu>
+    <kaynak_kodu>HMP JT76 16C657 AB</kaynak_kodu>
+    <urun_adi>Ford Courier Kaput Açma Mandalı 2018+ (Telli, Uzun) (JT76 16C657 AB)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>600</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1047164</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP R2X6 16C657 AA</stok_kodu>
+    <kaynak_kodu>HMP R2X6 16C657 AA</kaynak_kodu>
+    <urun_adi>Ford Courier Kaput Açma Mandalı 2023+ (Telli) (R2X6 16C657 AA)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>600</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1047165</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-BMY 1107B</stok_kodu>
+    <kaynak_kodu>BMY 1107B</kaynak_kodu>
+    <urun_adi>Ford Fiesta / Focus / Puma Piston Kol Burcu 2011+ (1.0 EcoBoost) (BMY 1107B)</urun_adi>
+    <uretici_kodu>BMY 1107B</uretici_kodu>
+    <satis_fiyati>400</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1047166</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP BK21 1130 EC</stok_kodu>
+    <kaynak_kodu>HMP BK21 1130 EC</kaynak_kodu>
+    <urun_adi>Ford Transit / Transit Custom Jant Kapağı 2012+ (16", V362-V363) (BK21 1130 EC)</urun_adi>
+    <uretici_kodu>ATY 0105210144</uretici_kodu>
+    <satis_fiyati>400</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1047167</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-YLM 12522</stok_kodu>
+    <kaynak_kodu>YLM 12522</kaynak_kodu>
+    <urun_adi>Ayna Mahruti Seti (YLM 12522)</urun_adi>
+    <uretici_kodu>YLM 12522</uretici_kodu>
+    <satis_fiyati>39100</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1047174</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-YLM 11939</stok_kodu>
+    <kaynak_kodu>YLM 11939</kaynak_kodu>
+    <urun_adi>Ford Transit İstavroz Kutusu 1992+ (Boş, T15) (YLM 11939)</urun_adi>
+    <uretici_kodu>YLM 11939</uretici_kodu>
+    <satis_fiyati>9000</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1047175</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-ERC 348</stok_kodu>
+    <kaynak_kodu>ERC 348</kaynak_kodu>
+    <urun_adi>Ford Transit Custom / Courier / Connect Tavan Anten Gövdesi 2012+ (ERC 348)</urun_adi>
+    <uretici_kodu>ERC348</uretici_kodu>
+    <satis_fiyati>300</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1047176</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-ERC 351</stok_kodu>
+    <kaynak_kodu>ERC 351</kaynak_kodu>
+    <urun_adi>Ford Courier Westinghouse Hortumu 2014+ (ERC 351)</urun_adi>
+    <uretici_kodu>ERC351</uretici_kodu>
+    <satis_fiyati>900</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1047177</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-ERC 352</stok_kodu>
+    <kaynak_kodu>ERC 352</kaynak_kodu>
+    <urun_adi>Ford Courier Westinghouse Hortumu 2018+ (ERC 352)</urun_adi>
+    <uretici_kodu>ERC352</uretici_kodu>
+    <satis_fiyati>1000</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1047178</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-ERC 353</stok_kodu>
+    <kaynak_kodu>ERC 353</kaynak_kodu>
+    <urun_adi>Ford Courier Ön Cam Direk Alt Plastiği Sol 2014+ (ERC 353)</urun_adi>
+    <uretici_kodu>ERC353</uretici_kodu>
+    <satis_fiyati>300</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1047179</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-ERC 354</stok_kodu>
+    <kaynak_kodu>ERC 354</kaynak_kodu>
+    <urun_adi>Ford Courier Ön Cam Direk Alt Plastiği Sağ 2014+ (ERC 354)</urun_adi>
+    <uretici_kodu>ERC354</uretici_kodu>
+    <satis_fiyati>300</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1047180</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-BMY 0805CB</stok_kodu>
+    <kaynak_kodu>BMY 0805CB</kaynak_kodu>
+    <urun_adi>Ford Connect / Transit Custom Piston Kol Cıvatası 2002+ (V184 - V347 TDCi) (BMY 0805CB)</urun_adi>
+    <uretici_kodu>BMY 0805CB</uretici_kodu>
+    <satis_fiyati>200</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1047181</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-BMY 0806CB</stok_kodu>
+    <kaynak_kodu>BMY 0806CB</kaynak_kodu>
+    <urun_adi>Ford Fiesta / Fusion / Focus Piston Kol Cıvatası 2003+ (1.4 - 1.6 TDCi, 10.9 M7x1 L:38 mm Torx) (BMY 0806CB)</urun_adi>
+    <uretici_kodu>BMY 0806CB</uretici_kodu>
+    <satis_fiyati>100</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1047182</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-BMY 0806B</stok_kodu>
+    <kaynak_kodu>BMY 0806B</kaynak_kodu>
+    <urun_adi>Ford Fiesta Piston Kol Burcu 2002+ (1.4 TDCi, Peugeot / Citroen 1.4 HDi Uyumlu) (BMY 0806B)</urun_adi>
+    <uretici_kodu>BMY 0806B</uretici_kodu>
+    <satis_fiyati>300</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1047183</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-BMY 0807B</stok_kodu>
+    <kaynak_kodu>BMY 0807B</kaynak_kodu>
+    <urun_adi>Ford Focus / C-Max / Courier Piston Kol Burcu 2004+ (1.5/1.6 TDCi Euro5) (BMY 0807B)</urun_adi>
+    <uretici_kodu>BMY 0807B</uretici_kodu>
+    <satis_fiyati>300</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1047184</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-BMY 1101B</stok_kodu>
+    <kaynak_kodu>BMY 1101B</kaynak_kodu>
+    <urun_adi>Ford Connect Piston Kol Burcu 2002+ (1.8 TDCi) (BMY 1101B)</urun_adi>
+    <uretici_kodu>BMY 1101B</uretici_kodu>
+    <satis_fiyati>300</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1047185</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-BMY 1106B</stok_kodu>
+    <kaynak_kodu>BMY 1106B</kaynak_kodu>
+    <urun_adi>Ford Transit Custom Piston Kol Burcu 2016+ (2.0 EcoBlue) (BMY 1106B)</urun_adi>
+    <uretici_kodu>BMY 1106B</uretici_kodu>
+    <satis_fiyati>400</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1047186</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-BMY 1108B</stok_kodu>
+    <kaynak_kodu>BMY 1108B</kaynak_kodu>
+    <urun_adi>Ford Ranger Piston Kol Burcu 2008+ (16V) (BMY 1108B)</urun_adi>
+    <uretici_kodu>BMY 1108B</uretici_kodu>
+    <satis_fiyati>400</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1047187</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 1918348-00-D</stok_kodu>
+    <kaynak_kodu>HMP 1918348-00-D</kaynak_kodu>
+    <urun_adi>Tesla Model Y Far Sağ 2025+ (Juniper) (1918348-00-D)</urun_adi>
+    <uretici_kodu>FY-TSL-25MDY-001</uretici_kodu>
+    <satis_fiyati>37200</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>-2</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1032095</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/HMP_1918348_00_D.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 1918348-10-D</stok_kodu>
+    <kaynak_kodu>HMP 1918348-10-D</kaynak_kodu>
+    <urun_adi>Tesla Model Y Far Sol 2025+ (Juniper) (1918348-10-D)</urun_adi>
+    <uretici_kodu>FY-TSL-25MDY-002</uretici_kodu>
+    <satis_fiyati>37200</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>-2</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1032096</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/HMP_1918348_10_D.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-ART M003.3017</stok_kodu>
+    <kaynak_kodu>ART M003.3017</kaynak_kodu>
+    <urun_adi>Ford Fiesta Dış Ayna Sağ 1994-1996 (Manuel, Siyah) (M003.3017)</urun_adi>
+    <uretici_kodu>M003.3017</uretici_kodu>
+    <satis_fiyati>1300</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>5</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>5</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1032431</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/ART_M003_3017.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-ART M003.3018</stok_kodu>
+    <kaynak_kodu>ART M003.3018</kaynak_kodu>
+    <urun_adi>Ford Fiesta Dış Ayna Sol 1994-1996 (Manuel, Siyah) (M003.3018)</urun_adi>
+    <uretici_kodu>M003.3018</uretici_kodu>
+    <satis_fiyati>1300</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>2</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>2</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1032432</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/ART_M003_3018.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-ART M003.3040</stok_kodu>
+    <kaynak_kodu>ART M003.3040</kaynak_kodu>
+    <urun_adi>Ford Escort Dış Ayna Sol 1995-1999 (Manuel, Astarlı, Değişen Kapak) (M003.3040)</urun_adi>
+    <uretici_kodu>M003.3040</uretici_kodu>
+    <satis_fiyati>2200</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>7</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>7</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1032447</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/ART_M003_3040.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-ART M003.3041</stok_kodu>
+    <kaynak_kodu>ART M003.3041</kaynak_kodu>
+    <urun_adi>Ford Escort Dış Ayna Sağ 1995-1999 (Manuel, Astarlı, Değişen Kapak) (M003.3041)</urun_adi>
+    <uretici_kodu>M003.3041</uretici_kodu>
+    <satis_fiyati>2200</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>7</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>7</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1032448</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/ART_M003_3041.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-ART M003.3308</stok_kodu>
+    <kaynak_kodu>ART M003.3308</kaynak_kodu>
+    <urun_adi>Ford Mondeo Dış Ayna Sol 2003-2007 (Manuel, Astarlı Kapak) (M003.3308)</urun_adi>
+    <uretici_kodu>M003.3308</uretici_kodu>
+    <satis_fiyati>2800</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>4</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>4</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1032523</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/ART_M003_3308.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-ART M003.3360</stok_kodu>
+    <kaynak_kodu>ART M003.3360</kaynak_kodu>
+    <urun_adi>Ford Ranger Dış Ayna Sol 2011+ (Elektrikli, Katlanır, Sinyalli, Siyah, 7 Fiş) (M003.3360)</urun_adi>
+    <uretici_kodu>M003.3360</uretici_kodu>
+    <satis_fiyati>5000</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>3</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>3</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1032539</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/ART_M003_3360.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-ART M003.3416</stok_kodu>
+    <kaynak_kodu>ART M003.3416</kaynak_kodu>
+    <urun_adi>Ford Transit Dış Ayna Sol 2001+ (Kısa Kol, Manuel) (M003.3416)</urun_adi>
+    <uretici_kodu>M003.3416</uretici_kodu>
+    <satis_fiyati>2300</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>10</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1032557</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/ART_M003_3416.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-BŞR 21222</stok_kodu>
+    <kaynak_kodu>BŞR 21222</kaynak_kodu>
+    <urun_adi>Ford Transit Arka Balata Takımı 2001+ (V184) (R-21222)</urun_adi>
+    <uretici_kodu>R-21222</uretici_kodu>
+    <satis_fiyati>3100</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>1</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>1</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1037094</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 11A821021F</stok_kodu>
+    <kaynak_kodu>HMP 11A821021F</kaynak_kodu>
+    <urun_adi>Volkswagen ID.4 Ön Çamurluk Sol 2019-2025 (11A821021F)</urun_adi>
+    <uretici_kodu>SZ01-ID.4H-101L</uretici_kodu>
+    <satis_fiyati>3400</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>3</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>3</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1039275</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/HMP_11A821021F.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 11A821022F</stok_kodu>
+    <kaynak_kodu>HMP 11A821022F</kaynak_kodu>
+    <urun_adi>Volkswagen ID.4 Ön Çamurluk Sağ 2019-2025 (11A821022F)</urun_adi>
+    <uretici_kodu>SZ01-ID.4H-101R</uretici_kodu>
+    <satis_fiyati>3400</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>3</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>3</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1039276</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/HMP_11A821022F.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 11A827025</stok_kodu>
+    <kaynak_kodu>HMP 11A827025</kaynak_kodu>
+    <urun_adi>Volkswagen ID.4 Bagaj Kapağı 2019-2025 (11A827025)</urun_adi>
+    <uretici_kodu>SZ01-ID.4H-301</uretici_kodu>
+    <satis_fiyati>36900</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>1</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>1</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1039278</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/HMP_11A827025.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 11A831055A</stok_kodu>
+    <kaynak_kodu>HMP 11A831055A</kaynak_kodu>
+    <urun_adi>Volkswagen ID.4 Ön Kapı Sol 2019-2025 (11A831055A)</urun_adi>
+    <uretici_kodu>SZ01-ID.4H-201L</uretici_kodu>
+    <satis_fiyati>16800</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>1</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>1</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1039279</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/HMP_11A831055A.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 11A831056A</stok_kodu>
+    <kaynak_kodu>HMP 11A831056A</kaynak_kodu>
+    <urun_adi>Volkswagen ID.4 Ön Kapı Sağ 2019-2025 (11A831056A)</urun_adi>
+    <uretici_kodu>SZ01-ID.4H-201R</uretici_kodu>
+    <satis_fiyati>16800</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>1</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>1</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1039280</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/HMP_11A831056A.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 11A833055</stok_kodu>
+    <kaynak_kodu>HMP 11A833055</kaynak_kodu>
+    <urun_adi>Volkswagen ID.4 Arka Kapı Sol 2019-2025 (11A833055)</urun_adi>
+    <uretici_kodu>SZ01-ID.4H-202L</uretici_kodu>
+    <satis_fiyati>16800</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>1</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>1</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1039281</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/HMP_11A833055.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 11A833056</stok_kodu>
+    <kaynak_kodu>HMP 11A833056</kaynak_kodu>
+    <urun_adi>Volkswagen ID.4 Arka Kapı Sağ 2019-2025 (11A833056)</urun_adi>
+    <uretici_kodu>SZ01-ID.4H-202R</uretici_kodu>
+    <satis_fiyati>16800</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>1</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>1</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1039282</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/HMP_11A833056.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 2K5823031</stok_kodu>
+    <kaynak_kodu>HMP 2K5823031</kaynak_kodu>
+    <urun_adi>Volkswagen Caddy Kaput 2015+ (2K5823031)</urun_adi>
+    <uretici_kodu>SZ01-CD15H-001</uretici_kodu>
+    <satis_fiyati>10500</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>25</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>25</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1039289</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/HMP_2K5823031.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 2K5827025</stok_kodu>
+    <kaynak_kodu>HMP 2K5827025</kaynak_kodu>
+    <urun_adi>Volkswagen Caddy Bagaj Kapağı 2015+ (2K5827025)</urun_adi>
+    <uretici_kodu>SZ01-CD15H-301</uretici_kodu>
+    <satis_fiyati>21000</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>20</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>20</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1039290</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/HMP_2K5827025.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 2K7821105</stok_kodu>
+    <kaynak_kodu>HMP 2K7821105</kaynak_kodu>
+    <urun_adi>Volkswagen Caddy Ön Çamurluk Sol 2020+ (2K7821105)</urun_adi>
+    <uretici_kodu>SZ01-CD20H-101L</uretici_kodu>
+    <satis_fiyati>4200</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>20</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>20</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1039291</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/HMP_2K7821105.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 2K7821106</stok_kodu>
+    <kaynak_kodu>HMP 2K7821106</kaynak_kodu>
+    <urun_adi>Volkswagen Caddy Ön Çamurluk Sağ 2020+ (2K7821106)</urun_adi>
+    <uretici_kodu>SZ01-CD20H-101R</uretici_kodu>
+    <satis_fiyati>4200</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>20</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>20</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1039292</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/HMP_2K7821106.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 2K7823033G</stok_kodu>
+    <kaynak_kodu>HMP 2K7823033G</kaynak_kodu>
+    <urun_adi>Volkswagen Caddy Kaput 2020+ (2K7823033G)</urun_adi>
+    <uretici_kodu>SZ01-CD20H-001</uretici_kodu>
+    <satis_fiyati>10500</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>20</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>20</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1039293</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/HMP_2K7823033G.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5G6827025Q</stok_kodu>
+    <kaynak_kodu>HMP 5G6827025Q</kaynak_kodu>
+    <urun_adi>Volkswagen Golf 7 Bagaj Kapağı 2013+ (5G6827025Q)</urun_adi>
+    <uretici_kodu>SZ01-GF14H-301</uretici_kodu>
+    <satis_fiyati>12800</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>15</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>15</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1039301</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/HMP_5G6827025Q.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5H4809843</stok_kodu>
+    <kaynak_kodu>HMP 5H4809843</kaynak_kodu>
+    <urun_adi>Volkswagen Golf 8 Arka Çamurluk Sol 2020+ (5H4809843)</urun_adi>
+    <uretici_kodu>SZ01-GF20H-401L</uretici_kodu>
+    <satis_fiyati>11600</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>2</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>2</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1039302</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5H4809844</stok_kodu>
+    <kaynak_kodu>HMP 5H4809844</kaynak_kodu>
+    <urun_adi>Volkswagen Golf 8 Arka Çamurluk Sağ 2020+ (5H4809844)</urun_adi>
+    <uretici_kodu>SZ01-GF20H-401R</uretici_kodu>
+    <satis_fiyati>11600</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>2</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>2</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1039303</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 1188831-00-J</stok_kodu>
+    <kaynak_kodu>HMP 1188831-00-J</kaynak_kodu>
+    <urun_adi>Tesla Model Y Direksiyon Kutusu 2020-2025 (Elektrikli) (1188831-00-J)</urun_adi>
+    <uretici_kodu>1044831-90</uretici_kodu>
+    <satis_fiyati>56400</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>5</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>5</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1041071</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/HMP_1188831_00_J.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-CNR C 621</stok_kodu>
+    <kaynak_kodu>CNR C 621</kaynak_kodu>
+    <urun_adi>Ford Transit Yağ Seviye Göstergesi Çubuğu 2006+ (2.4 TDCi) (C 621)</urun_adi>
+    <uretici_kodu>C 621</uretici_kodu>
+    <satis_fiyati>300</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>24</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>24</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1041413</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-CNR C 630</stok_kodu>
+    <kaynak_kodu>CNR C 630</kaynak_kodu>
+    <urun_adi>Ford Connect Yağ Seviye Göstergesi Çubuğu 2002+ (1.8 TDCi) (C 630)</urun_adi>
+    <uretici_kodu>C 630</uretici_kodu>
+    <satis_fiyati>300</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>30</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>30</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1041415</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 6V0853653C</stok_kodu>
+    <kaynak_kodu>HMP 6V0853653C</kaynak_kodu>
+    <urun_adi>Skoda Fabia Ön Panjur 2018+ (Krom) (6V0853653C)</urun_adi>
+    <uretici_kodu>KL-07-030</uretici_kodu>
+    <satis_fiyati>6100</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042511</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 3J0805588C</stok_kodu>
+    <kaynak_kodu>HMP 3J0805588C</kaynak_kodu>
+    <urun_adi>Skoda Superb Ön Panel 2024+ (3J0805588C)</urun_adi>
+    <uretici_kodu>KL-10C-013</uretici_kodu>
+    <satis_fiyati>9700</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042777</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 3P0121763</stok_kodu>
+    <kaynak_kodu>HMP 3P0121763</kaynak_kodu>
+    <urun_adi>Skoda Superb Ön Tampon Hava Kanalı Sol 2024+ (3P0121763)</urun_adi>
+    <uretici_kodu>KL-10C-016-L</uretici_kodu>
+    <satis_fiyati>1000</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042778</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 3P0121764</stok_kodu>
+    <kaynak_kodu>HMP 3P0121764</kaynak_kodu>
+    <urun_adi>Skoda Superb Ön Tampon Hava Kanalı Sağ 2024+ (3P0121764)</urun_adi>
+    <uretici_kodu>KL-10C-016-R</uretici_kodu>
+    <satis_fiyati>1000</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042779</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 3P0805931A</stok_kodu>
+    <kaynak_kodu>HMP 3P0805931A</kaynak_kodu>
+    <urun_adi>Skoda Superb Far Üst Sacı Sol 2024+ (3P0805931A)</urun_adi>
+    <uretici_kodu>KL-10C-018-L</uretici_kodu>
+    <satis_fiyati>1400</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042780</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 3P0805932A</stok_kodu>
+    <kaynak_kodu>HMP 3P0805932A</kaynak_kodu>
+    <urun_adi>Skoda Superb Far Üst Sacı Sağ 2024+ (3P0805932A)</urun_adi>
+    <uretici_kodu>KL-10C-018-R</uretici_kodu>
+    <satis_fiyati>1400</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042781</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 3P0807055</stok_kodu>
+    <kaynak_kodu>HMP 3P0807055</kaynak_kodu>
+    <urun_adi>Skoda Superb Ön Tampon Braketi Sol 2024+ (3P0807055)</urun_adi>
+    <uretici_kodu>KL-10C-017-L</uretici_kodu>
+    <satis_fiyati>1800</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042782</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 3P0807056</stok_kodu>
+    <kaynak_kodu>HMP 3P0807056</kaynak_kodu>
+    <urun_adi>Skoda Superb Ön Tampon Braketi Sağ 2024+ (3P0807056)</urun_adi>
+    <uretici_kodu>KL-10C-017-R</uretici_kodu>
+    <satis_fiyati>1800</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042783</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 3P0807061</stok_kodu>
+    <kaynak_kodu>HMP 3P0807061</kaynak_kodu>
+    <urun_adi>Skoda Superb Ön Tampon Alt Spoyler 2024+ (3P0807061)</urun_adi>
+    <uretici_kodu>KL-10C-014</uretici_kodu>
+    <satis_fiyati>4300</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042784</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 3P0807221</stok_kodu>
+    <kaynak_kodu>HMP 3P0807221</kaynak_kodu>
+    <urun_adi>Skoda Superb Ön Tampon 2024+ (3P0807221)</urun_adi>
+    <uretici_kodu>KL-10C-001</uretici_kodu>
+    <satis_fiyati>12700</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042785</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 3P0807611</stok_kodu>
+    <kaynak_kodu>HMP 3P0807611</kaynak_kodu>
+    <urun_adi>Skoda Superb Ön Tampon Alt Deflektör 2024+ (3P0807611)</urun_adi>
+    <uretici_kodu>KL-10C-015</uretici_kodu>
+    <satis_fiyati>5700</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042786</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 3P0853245</stok_kodu>
+    <kaynak_kodu>HMP 3P0853245</kaynak_kodu>
+    <urun_adi>Skoda Superb Ön Tampon Süs Çıtası Orta 2024+ (Krom) (3P0853245)</urun_adi>
+    <uretici_kodu>KL-10C-008</uretici_kodu>
+    <satis_fiyati>1600</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042787</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 3P0853253</stok_kodu>
+    <kaynak_kodu>HMP 3P0853253</kaynak_kodu>
+    <urun_adi>Skoda Superb Ön Tampon Süs Çıtası Sol 2024+ (Krom) (3P0853253)</urun_adi>
+    <uretici_kodu>KL-10C-012-L</uretici_kodu>
+    <satis_fiyati>1800</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042788</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 3P0853254</stok_kodu>
+    <kaynak_kodu>HMP 3P0853254</kaynak_kodu>
+    <urun_adi>Skoda Superb Ön Tampon Süs Çıtası Sağ 2024+ (Krom) (3P0853254)</urun_adi>
+    <uretici_kodu>KL-10C-012-R</uretici_kodu>
+    <satis_fiyati>1800</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042789</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 3P0853653A</stok_kodu>
+    <kaynak_kodu>HMP 3P0853653A</kaynak_kodu>
+    <urun_adi>Skoda Superb Ön Panjur 2024+ (Krom, Çerçevesiz) (3P0853653A)</urun_adi>
+    <uretici_kodu>KL-10C-003-2</uretici_kodu>
+    <satis_fiyati>9100</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042792</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 3P0853665A 9B9</stok_kodu>
+    <kaynak_kodu>HMP 3P0853665A 9B9</kaynak_kodu>
+    <urun_adi>Skoda Superb Ön Tampon Panjuru Sol 2024+ (3P0853665A 9B9)</urun_adi>
+    <uretici_kodu>KL-10C-009-L</uretici_kodu>
+    <satis_fiyati>1100</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042795</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 3P0853666A 9B9</stok_kodu>
+    <kaynak_kodu>HMP 3P0853666A 9B9</kaynak_kodu>
+    <urun_adi>Skoda Superb Ön Tampon Panjuru Sağ 2024+ (3P0853666A 9B9)</urun_adi>
+    <uretici_kodu>KL-10C-009-R</uretici_kodu>
+    <satis_fiyati>1100</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042796</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 3P0853677 9B9</stok_kodu>
+    <kaynak_kodu>HMP 3P0853677 9B9</kaynak_kodu>
+    <urun_adi>Skoda Superb Ön Tampon Panjuru 2024+ (3P0853677 9B9)</urun_adi>
+    <uretici_kodu>KL-10C-007</uretici_kodu>
+    <satis_fiyati>3200</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042797</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 3P0853761 6DH</stok_kodu>
+    <kaynak_kodu>HMP 3P0853761 6DH</kaynak_kodu>
+    <urun_adi>Skoda Superb Ön Panjur Çerçevesi 2024+ (Parlak Krom) (3P0853761 6DH)</urun_adi>
+    <uretici_kodu>KL-10C-004-1</uretici_kodu>
+    <satis_fiyati>2800</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042798</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 3P0853767A</stok_kodu>
+    <kaynak_kodu>HMP 3P0853767A</kaynak_kodu>
+    <urun_adi>Skoda Superb Ön Tampon Süs Çıtası Sol 2024+ (Delikli) (3P0853767A)</urun_adi>
+    <uretici_kodu>KL-10C-011-L</uretici_kodu>
+    <satis_fiyati>1400</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042801</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 3P0853768A</stok_kodu>
+    <kaynak_kodu>HMP 3P0853768A</kaynak_kodu>
+    <urun_adi>Skoda Superb Ön Tampon Süs Çıtası Sağ 2024+ (Delikli) (3P0853768A)</urun_adi>
+    <uretici_kodu>KL-10C-011-R</uretici_kodu>
+    <satis_fiyati>1400</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042803</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 565805588K</stok_kodu>
+    <kaynak_kodu>HMP 565805588K</kaynak_kodu>
+    <urun_adi>Skoda Kodiaq Ön Panel 2017+ (565805588K)</urun_adi>
+    <uretici_kodu>KL-12-017-1</uretici_kodu>
+    <satis_fiyati>4700</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042808</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 565807109J</stok_kodu>
+    <kaynak_kodu>HMP 565807109J</kaynak_kodu>
+    <urun_adi>Skoda Kodiaq Ön Tampon Demiri 2017+ (565807109J)</urun_adi>
+    <uretici_kodu>KL-12-028</uretici_kodu>
+    <satis_fiyati>4200</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042809</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 565807441</stok_kodu>
+    <kaynak_kodu>HMP 565807441</kaynak_kodu>
+    <urun_adi>Skoda Kodiaq Arka Çeki Demir Kapağı 2017+ (565807441)</urun_adi>
+    <uretici_kodu>KL-12-030-3</uretici_kodu>
+    <satis_fiyati>700</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042810</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 565809957B</stok_kodu>
+    <kaynak_kodu>HMP 565809957B</kaynak_kodu>
+    <urun_adi>Skoda Kodiaq Ön Çamurluk Davlumbazı Sol 2017+ (565809957B)</urun_adi>
+    <uretici_kodu>KL-12-020-L</uretici_kodu>
+    <satis_fiyati>1700</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042811</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 565809958B</stok_kodu>
+    <kaynak_kodu>HMP 565809958B</kaynak_kodu>
+    <urun_adi>Skoda Kodiaq Ön Çamurluk Davlumbazı Sağ 2017+ (565809958B)</urun_adi>
+    <uretici_kodu>KL-12-020-R</uretici_kodu>
+    <satis_fiyati>1700</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042812</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 565853761B</stok_kodu>
+    <kaynak_kodu>HMP 565853761B</kaynak_kodu>
+    <urun_adi>Skoda Kodiaq Ön Panjur Çerçevesi 2022+ (Parlak Krom) (565853761B)</urun_adi>
+    <uretici_kodu>KL-12-036</uretici_kodu>
+    <satis_fiyati>2500</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042813</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 57A805588D</stok_kodu>
+    <kaynak_kodu>HMP 57A805588D</kaynak_kodu>
+    <urun_adi>Skoda Karoq Ön Panel 2018+ (57A805588D)</urun_adi>
+    <uretici_kodu>KL-KR-002</uretici_kodu>
+    <satis_fiyati>6500</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042816</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 57A807367</stok_kodu>
+    <kaynak_kodu>HMP 57A807367</kaynak_kodu>
+    <urun_adi>Skoda Karoq Sis Far Çerçevesi Sol 2018+ (Sissiz) (57A807367)</urun_adi>
+    <uretici_kodu>KL-KR-003-L BLACK</uretici_kodu>
+    <satis_fiyati>1300</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042817</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 57A807368</stok_kodu>
+    <kaynak_kodu>HMP 57A807368</kaynak_kodu>
+    <urun_adi>Skoda Karoq Sis Far Çerçevesi Sağ 2018+ (Sissiz) (57A807368)</urun_adi>
+    <uretici_kodu>KL-KR-003-R BLACK</uretici_kodu>
+    <satis_fiyati>1300</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042818</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 57A853653</stok_kodu>
+    <kaynak_kodu>HMP 57A853653</kaynak_kodu>
+    <urun_adi>Skoda Karoq Ön Panjur 2018+ (Krom Çerçeveli) (57A853653)</urun_adi>
+    <uretici_kodu>KL-KR-008</uretici_kodu>
+    <satis_fiyati>7400</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042819</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 57A853677</stok_kodu>
+    <kaynak_kodu>HMP 57A853677</kaynak_kodu>
+    <urun_adi>Skoda Karoq Ön Tampon Orta Izgara 2018+ (57A853677)</urun_adi>
+    <uretici_kodu>KL-KR-003-M</uretici_kodu>
+    <satis_fiyati>1800</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042820</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5E3121763F</stok_kodu>
+    <kaynak_kodu>HMP 5E3121763F</kaynak_kodu>
+    <urun_adi>Skoda Octavia Ön Tampon Hava Kanalı Sol 2025+ (5E3121763F)</urun_adi>
+    <uretici_kodu>KL-04C-019-L</uretici_kodu>
+    <satis_fiyati>700</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042823</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5E3121763G</stok_kodu>
+    <kaynak_kodu>HMP 5E3121763G</kaynak_kodu>
+    <urun_adi>Skoda Octavia Ön Tampon Hava Kanalı Kapağı Sol 2025+ (5E3121763G)</urun_adi>
+    <uretici_kodu>KL-04C-020-L</uretici_kodu>
+    <satis_fiyati>700</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042824</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5E3121764F</stok_kodu>
+    <kaynak_kodu>HMP 5E3121764F</kaynak_kodu>
+    <urun_adi>Skoda Octavia Ön Tampon Hava Kanalı Sağ 2025+ (5E3121764F)</urun_adi>
+    <uretici_kodu>KL-04C-019-R</uretici_kodu>
+    <satis_fiyati>700</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042825</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5E3121764G</stok_kodu>
+    <kaynak_kodu>HMP 5E3121764G</kaynak_kodu>
+    <urun_adi>Skoda Octavia Ön Tampon Hava Kanalı Kapağı Sağ 2025+ (5E3121764G)</urun_adi>
+    <uretici_kodu>KL-04C-020-R</uretici_kodu>
+    <satis_fiyati>700</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042826</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5E3807055B</stok_kodu>
+    <kaynak_kodu>HMP 5E3807055B</kaynak_kodu>
+    <urun_adi>Skoda Octavia Ön Tampon Braketi Sol 2025+ (5E3807055B)</urun_adi>
+    <uretici_kodu>KL-04C-016-L</uretici_kodu>
+    <satis_fiyati>1600</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042827</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5E3807056B</stok_kodu>
+    <kaynak_kodu>HMP 5E3807056B</kaynak_kodu>
+    <urun_adi>Skoda Octavia Ön Tampon Braketi Sağ 2025+ (5E3807056B)</urun_adi>
+    <uretici_kodu>KL-04C-016-R</uretici_kodu>
+    <satis_fiyati>1600</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042828</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5E3807221L</stok_kodu>
+    <kaynak_kodu>HMP 5E3807221L</kaynak_kodu>
+    <urun_adi>Skoda Octavia Ön Tampon 2025+ (5E3807221L)</urun_adi>
+    <uretici_kodu>KL-04C-001-1</uretici_kodu>
+    <satis_fiyati>12500</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042829</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5E3807221M</stok_kodu>
+    <kaynak_kodu>HMP 5E3807221M</kaynak_kodu>
+    <urun_adi>Skoda Octavia Ön Tampon 2025+ (Far Yıkamalı) (5E3807221M)</urun_adi>
+    <uretici_kodu>KL-04C-001-2</uretici_kodu>
+    <satis_fiyati>13200</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042830</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5E3807367A</stok_kodu>
+    <kaynak_kodu>HMP 5E3807367A</kaynak_kodu>
+    <urun_adi>Skoda Octavia Ön Tampon Panjuru Sağ 2025+ (5E3807367A)</urun_adi>
+    <uretici_kodu>KL-04C-011-L</uretici_kodu>
+    <satis_fiyati>1000</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042831</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5E3807368A</stok_kodu>
+    <kaynak_kodu>HMP 5E3807368A</kaynak_kodu>
+    <urun_adi>Skoda Octavia Ön Tampon Panjuru Sol 2025+ (5E3807368A)</urun_adi>
+    <uretici_kodu>KL-04C-011-R</uretici_kodu>
+    <satis_fiyati>1000</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042832</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5E3807611D</stok_kodu>
+    <kaynak_kodu>HMP 5E3807611D</kaynak_kodu>
+    <urun_adi>Skoda Octavia Ön Tampon Spoyler 2025+ (5E3807611D)</urun_adi>
+    <uretici_kodu>KL-04C-014</uretici_kodu>
+    <satis_fiyati>3100</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042833</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5E3807723A</stok_kodu>
+    <kaynak_kodu>HMP 5E3807723A</kaynak_kodu>
+    <urun_adi>Skoda Octavia Ön Panjur Braketi Sol 2025+ (5E3807723A)</urun_adi>
+    <uretici_kodu>KL-04C-007-L</uretici_kodu>
+    <satis_fiyati>1200</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042834</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5E3807724A</stok_kodu>
+    <kaynak_kodu>HMP 5E3807724A</kaynak_kodu>
+    <urun_adi>Skoda Octavia Ön Panjur Braketi Sağ 2025+ (5E3807724A)</urun_adi>
+    <uretici_kodu>KL-04C-007-R</uretici_kodu>
+    <satis_fiyati>1200</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042835</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5E3807833D</stok_kodu>
+    <kaynak_kodu>HMP 5E3807833D</kaynak_kodu>
+    <urun_adi>Skoda Octavia Ön Tampon Hava Kapağı Sol 2025+ (5E3807833D)</urun_adi>
+    <uretici_kodu>KL-04C-021-L</uretici_kodu>
+    <satis_fiyati>1100</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042836</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5E3807834D</stok_kodu>
+    <kaynak_kodu>HMP 5E3807834D</kaynak_kodu>
+    <urun_adi>Skoda Octavia Ön Tampon Hava Kapağı Sağ 2025+ (5E3807834D)</urun_adi>
+    <uretici_kodu>KL-04C-021-R</uretici_kodu>
+    <satis_fiyati>1100</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042837</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5E3853343B</stok_kodu>
+    <kaynak_kodu>HMP 5E3853343B</kaynak_kodu>
+    <urun_adi>Skoda Octavia Ön Panjur Üst Kapak 2025+ (5E3853343B)</urun_adi>
+    <uretici_kodu>KL-04C-005</uretici_kodu>
+    <satis_fiyati>1000</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042840</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5E3853653C ZD4</stok_kodu>
+    <kaynak_kodu>HMP 5E3853653C ZD4</kaynak_kodu>
+    <urun_adi>Skoda Octavia Ön Panjur 2025+ (Çerçevesiz) (5E3853653C ZD4)</urun_adi>
+    <uretici_kodu>KL-04C-003</uretici_kodu>
+    <satis_fiyati>5800</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042841</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5E3853655B</stok_kodu>
+    <kaynak_kodu>HMP 5E3853655B</kaynak_kodu>
+    <urun_adi>Skoda Octavia Radar Kapağı 2025+ (5E3853655B)</urun_adi>
+    <uretici_kodu>KL-04C-006</uretici_kodu>
+    <satis_fiyati>1100</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042842</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5E3853677C</stok_kodu>
+    <kaynak_kodu>HMP 5E3853677C</kaynak_kodu>
+    <urun_adi>Skoda Octavia Ön Tampon Panjuru 2025+ (5E3853677C)</urun_adi>
+    <uretici_kodu>KL-04C-010</uretici_kodu>
+    <satis_fiyati>2900</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042843</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5E3853761B</stok_kodu>
+    <kaynak_kodu>HMP 5E3853761B</kaynak_kodu>
+    <urun_adi>Skoda Octavia Ön Panjur Çerçevesi 2025+ (Parlak Krom) (5E3853761B)</urun_adi>
+    <uretici_kodu>KL-04C-004-1</uretici_kodu>
+    <satis_fiyati>2500</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042844</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5E3853761C</stok_kodu>
+    <kaynak_kodu>HMP 5E3853761C</kaynak_kodu>
+    <urun_adi>Skoda Octavia Ön Panjur Çerçevesi 2025+ (Parlak Siyah) (5E3853761C)</urun_adi>
+    <uretici_kodu>KL-04C-004-2</uretici_kodu>
+    <satis_fiyati>2500</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042845</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5E3853767A 9B9</stok_kodu>
+    <kaynak_kodu>HMP 5E3853767A 9B9</kaynak_kodu>
+    <urun_adi>Skoda Octavia Ön Tampon Süs Çıtası Sol 2025+ (Siyah) (5E3853767A 9B9)</urun_adi>
+    <uretici_kodu>KL-04C-013-L</uretici_kodu>
+    <satis_fiyati>1800</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042846</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5E3853767B 2ZZ</stok_kodu>
+    <kaynak_kodu>HMP 5E3853767B 2ZZ</kaynak_kodu>
+    <urun_adi>Skoda Octavia Ön Tampon Süs Çıtası Sol 2025+ (Krom) (5E3853767B 2ZZ)</urun_adi>
+    <uretici_kodu>KL-04C-012-L</uretici_kodu>
+    <satis_fiyati>2000</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042847</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5E3853768A 9B9</stok_kodu>
+    <kaynak_kodu>HMP 5E3853768A 9B9</kaynak_kodu>
+    <urun_adi>Skoda Octavia Ön Tampon Süs Çıtası Sağ 2025+ (Siyah) (5E3853768A 9B9)</urun_adi>
+    <uretici_kodu>KL-04C-013-R</uretici_kodu>
+    <satis_fiyati>1800</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042848</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 5E3853768B 2ZZ</stok_kodu>
+    <kaynak_kodu>HMP 5E3853768B 2ZZ</kaynak_kodu>
+    <urun_adi>Skoda Octavia Ön Tampon Süs Çıtası Sağ 2025+ (Krom) (5E3853768B 2ZZ)</urun_adi>
+    <uretici_kodu>KL-04C-012-R</uretici_kodu>
+    <satis_fiyati>2000</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042849</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 6V0807221F</stok_kodu>
+    <kaynak_kodu>HMP 6V0807221F</kaynak_kodu>
+    <urun_adi>Skoda Fabia Ön Tampon 2018+ (6V0807221F)</urun_adi>
+    <uretici_kodu>KL-07-037</uretici_kodu>
+    <satis_fiyati>7700</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042857</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 6V6807421F</stok_kodu>
+    <kaynak_kodu>HMP 6V6807421F</kaynak_kodu>
+    <urun_adi>Skoda Fabia Arka Tampon 2018+ (6V6807421F)</urun_adi>
+    <uretici_kodu>KL-07-038</uretici_kodu>
+    <satis_fiyati>8100</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042860</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 6VA805588</stok_kodu>
+    <kaynak_kodu>HMP 6VA805588</kaynak_kodu>
+    <urun_adi>Skoda Fabia Ön Panel 2021+ (6VA805588)</urun_adi>
+    <uretici_kodu>KL-07-064</uretici_kodu>
+    <satis_fiyati>9300</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042865</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 6VA807217F</stok_kodu>
+    <kaynak_kodu>HMP 6VA807217F</kaynak_kodu>
+    <urun_adi>Skoda Fabia Ön Tampon 2021+ (6VA807217F)</urun_adi>
+    <uretici_kodu>KL-07-055</uretici_kodu>
+    <satis_fiyati>10000</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042866</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 6VA807367</stok_kodu>
+    <kaynak_kodu>HMP 6VA807367</kaynak_kodu>
+    <urun_adi>Skoda Fabia Sis Far Kapağı Sol 2021+ (Sissiz) (6VA807367)</urun_adi>
+    <uretici_kodu>KL-07-063-L</uretici_kodu>
+    <satis_fiyati>900</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042867</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 6VA807368</stok_kodu>
+    <kaynak_kodu>HMP 6VA807368</kaynak_kodu>
+    <urun_adi>Skoda Fabia Sis Far Kapağı Sağ 2021+ (Sissiz) (6VA807368)</urun_adi>
+    <uretici_kodu>KL-07-063-R</uretici_kodu>
+    <satis_fiyati>900</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042868</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 6VA807611</stok_kodu>
+    <kaynak_kodu>HMP 6VA807611</kaynak_kodu>
+    <urun_adi>Skoda Fabia Ön Tampon Alt Spoyler 2021+ (6VA807611)</urun_adi>
+    <uretici_kodu>KL-07-065</uretici_kodu>
+    <satis_fiyati>2000</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042869</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 6VA807681</stok_kodu>
+    <kaynak_kodu>HMP 6VA807681</kaynak_kodu>
+    <urun_adi>Skoda Fabia Sis Far Kapağı Sol 2021+ (Sisli) (6VA807681)</urun_adi>
+    <uretici_kodu>KL-07-062-L</uretici_kodu>
+    <satis_fiyati>900</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042870</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 6VA807682</stok_kodu>
+    <kaynak_kodu>HMP 6VA807682</kaynak_kodu>
+    <urun_adi>Skoda Fabia Sis Far Kapağı Sağ 2021+ (Sisli) (6VA807682)</urun_adi>
+    <uretici_kodu>KL-07-062-R</uretici_kodu>
+    <satis_fiyati>900</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042871</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 6VA807723</stok_kodu>
+    <kaynak_kodu>HMP 6VA807723</kaynak_kodu>
+    <urun_adi>Skoda Fabia Ön Panjur Braketi Sol 2021+ (6VA807723)</urun_adi>
+    <uretici_kodu>KL-07-060-L</uretici_kodu>
+    <satis_fiyati>1100</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042872</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 6VA807724</stok_kodu>
+    <kaynak_kodu>HMP 6VA807724</kaynak_kodu>
+    <urun_adi>Skoda Fabia Ön Panjur Braketi Sağ 2021+ (6VA807724)</urun_adi>
+    <uretici_kodu>KL-07-060-R</uretici_kodu>
+    <satis_fiyati>1100</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042873</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 6VA853653</stok_kodu>
+    <kaynak_kodu>HMP 6VA853653</kaynak_kodu>
+    <urun_adi>Skoda Fabia Ön Panjur 2021+ (6VA853653)</urun_adi>
+    <uretici_kodu>KL-07-057</uretici_kodu>
+    <satis_fiyati>5600</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042874</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 6VA853655</stok_kodu>
+    <kaynak_kodu>HMP 6VA853655</kaynak_kodu>
+    <urun_adi>Skoda Fabia Ön Panjur Radar Kapağı 2021+ (6VA853655)</urun_adi>
+    <uretici_kodu>KL-07-059</uretici_kodu>
+    <satis_fiyati>1000</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042875</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 6VA853677</stok_kodu>
+    <kaynak_kodu>HMP 6VA853677</kaynak_kodu>
+    <urun_adi>Skoda Fabia Ön Tampon Orta Izgara 2021+ (6VA853677)</urun_adi>
+    <uretici_kodu>KL-07-061</uretici_kodu>
+    <satis_fiyati>2800</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042876</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 6VA853761</stok_kodu>
+    <kaynak_kodu>HMP 6VA853761</kaynak_kodu>
+    <urun_adi>Skoda Fabia Ön Panjur Çerçevesi 2021+ (Krom) (6VA853761)</urun_adi>
+    <uretici_kodu>KL-07-058</uretici_kodu>
+    <satis_fiyati>2500</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042877</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 6VE0807421</stok_kodu>
+    <kaynak_kodu>HMP 6VE0807421</kaynak_kodu>
+    <urun_adi>Skoda Fabia Arka Tampon 2021+ (6VE0807421)</urun_adi>
+    <uretici_kodu>KL-07-056</uretici_kodu>
+    <satis_fiyati>10400</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042882</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-SAC-900209009</stok_kodu>
+    <kaynak_kodu>SAC-900209009</kaynak_kodu>
+    <urun_adi>Ford Mondeo Arka Amortisör Takozu 2007-2011 (900 209 009)</urun_adi>
+    <uretici_kodu>900 209 009</uretici_kodu>
+    <satis_fiyati>1600</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>1</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>1</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1043521</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-EUR-1666661880</stok_kodu>
+    <kaynak_kodu>EUR-1666661880</kaynak_kodu>
+    <urun_adi>Ford Focus Debriyaj Bilyası 1998-2005 (1.6) (1666661880)</urun_adi>
+    <uretici_kodu>1666661880</uretici_kodu>
+    <satis_fiyati>2600</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>19</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>19</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1046920</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-MGA-55587</stok_kodu>
+    <kaynak_kodu>MGA-55587</kaynak_kodu>
+    <urun_adi>Ford Transit Custom Ön Fren Disk Balatası 2012+ (Kablolu, V362 / V363) (MGA-55587)</urun_adi>
+    <uretici_kodu>MGA-55587</uretici_kodu>
+    <satis_fiyati>1700</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>28</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>28</himpeks_stok>
+    <birim>SET</birim>
+    <himpeks_id>74187</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/MGA_55587.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-EY16 5019 AA</stok_kodu>
+    <kaynak_kodu>EY16 5019 AA</kaynak_kodu>
+    <urun_adi>Ford Courier Ön Motor Traversi 2014+ (EY16 5019 AA)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>30400</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>3</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>3</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>244339</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/EY16_5019_AA.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HOE BK21 F618K78 FA35B8</stok_kodu>
+    <kaynak_kodu>HOE BK21 F618K78 FA35B8</kaynak_kodu>
+    <urun_adi>Ford Transit Custom Koltuk Sırt Yatırma Makarası 2012+ (BK21 F618K78)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <satis_fiyati>300</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>246742</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/HOE_BK21_F618K78_FA35B8.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-MGA-70650</stok_kodu>
+    <kaynak_kodu>MGA-70650</kaynak_kodu>
+    <urun_adi>Ford Courier Komple Aks Sağ 2014+ (Uzun) (70650)</urun_adi>
+    <uretici_kodu>70650</uretici_kodu>
+    <satis_fiyati>4500</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>25</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>25</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>76267</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/main/resim/MGA_70650.jpg</resim></resimler>
+  </urun>
+</urunler>
