@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urunler>
+  <urun>
+    <stok_kodu>HMPX-DAY-KPV333</stok_kodu>
+    <kaynak_kodu>DAY-KPV333</kaynak_kodu>
+    <urun_adi>Ford Courier / Focus / C-Max 1.5/1.6 TDCi V Kayış Gergi Seti 2005+ (Euro 4) (6PK 975) (KPV333)</urun_adi>
+    <uretici_kodu>KPV333</uretici_kodu>
+    <tedarikci_marka>DAYCO</tedarikci_marka>
+    <satis_fiyati>3250</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>52</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>52</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>18834</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/logosuz/r/DAY_KPV333.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-KNP 152 K167 01</stok_kodu>
+    <kaynak_kodu>KNP 152 K167 01</kaynak_kodu>
+    <urun_adi>Volkswagen Passat Krank Kasnak 2000-2005 (1.9-2.0 TDI) (152 K167 01)</urun_adi>
+    <uretici_kodu>152 K167 01</uretici_kodu>
+    <tedarikci_marka>KENTPAR</tedarikci_marka>
+    <satis_fiyati>2250</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>21</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>21</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>268056</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/logosuz/r/KNP_152_K167_01.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 2G0853651L RYP</stok_kodu>
+    <kaynak_kodu>HMP 2G0853651L RYP</kaynak_kodu>
+    <urun_adi>Volkswagen Polo Ön Panjur 2017+ (Nikelajlı) (2G0853651L RYP)</urun_adi>
+    <uretici_kodu>PZ18P-004</uretici_kodu>
+    <tedarikci_marka>HMPX-VAG</tedarikci_marka>
+    <satis_fiyati>1250</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>31</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>31</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>223841</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/logosuz/r/HMP_2G0853651L_RYP.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 1J0853653 GRU</stok_kodu>
+    <kaynak_kodu>HMP 1J0853653 GRU</kaynak_kodu>
+    <urun_adi>Volkswagen Golf 4 Ön Panjur Dış 1997-2004 (Astarlı) (1J0853653 GRU)</urun_adi>
+    <uretici_kodu>PH4213</uretici_kodu>
+    <tedarikci_marka>HMPX-VAG</tedarikci_marka>
+    <satis_fiyati>1000</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>248913</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/logosuz/r/HMP_1J0853653_GRU.jpg</resim></resimler>
+  </urun>
+</urunler>
