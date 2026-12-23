@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urunler>
+  <urun>
+    <stok_kodu>HMPX-CNR 1C1O 6379 AB</stok_kodu>
+    <kaynak_kodu>CNR 1C1O 6379 AB</kaynak_kodu>
+    <urun_adi>Ford Transit Volant Cıvatası 2001+ (1C1O 6379 AB)</urun_adi>
+    <uretici_kodu>C 673</uretici_kodu>
+    <tedarikci_marka>CANER</tedarikci_marka>
+    <satis_fiyati>250</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>25</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>25</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>214240</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/logosuz/r/CNR_1C1O_6379_AB.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-CNR 92VB 2A225 AA</stok_kodu>
+    <kaynak_kodu>CNR 92VB 2A225 AA</kaynak_kodu>
+    <urun_adi>Ford Transit Arka Fren Yay Takımı Sağ (M-12, 4 Parça) (92VB 2A225 AA)</urun_adi>
+    <uretici_kodu>C 005</uretici_kodu>
+    <tedarikci_marka>CANER</tedarikci_marka>
+    <satis_fiyati>200</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>20</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>20</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>214346</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/logosuz/r/CNR_92VB_2A225_AA.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-CNR 92VB 2A225 BA</stok_kodu>
+    <kaynak_kodu>CNR 92VB 2A225 BA</kaynak_kodu>
+    <urun_adi>Ford Transit Arka Fren Yay Takımı Sağ (M-15, 4 Parça) (92VB 2A225 BA)</urun_adi>
+    <uretici_kodu>C 003</uretici_kodu>
+    <tedarikci_marka>CANER</tedarikci_marka>
+    <satis_fiyati>200</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>13</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>13</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>214347</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/logosuz/r/CNR_92VB_2A225_BA.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-CNR 92VB 2A226 AA</stok_kodu>
+    <kaynak_kodu>CNR 92VB 2A226 AA</kaynak_kodu>
+    <urun_adi>Ford Transit Arka Fren Yay Takımı Sol (M-12, 4 Parça) (92VB 2A226 AA)</urun_adi>
+    <uretici_kodu>C 006</uretici_kodu>
+    <tedarikci_marka>CANER</tedarikci_marka>
+    <satis_fiyati>200</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>20</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>20</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>214348</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/logosuz/r/CNR_92VB_2A226_AA.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-CNR 92VB 2A226 BA</stok_kodu>
+    <kaynak_kodu>CNR 92VB 2A226 BA</kaynak_kodu>
+    <urun_adi>Ford Transit Arka Fren Yay Takımı Sol (M-15, 4 Parça) (92VB 2A226 BA)</urun_adi>
+    <uretici_kodu>C 004</uretici_kodu>
+    <tedarikci_marka>CANER</tedarikci_marka>
+    <satis_fiyati>200</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>13</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>13</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>214349</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/logosuz/r/CNR_92VB_2A226_BA.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-CNR C 020</stok_kodu>
+    <kaynak_kodu>CNR C 020</kaynak_kodu>
+    <urun_adi>Ford Transit Arka Kaliper Gergi Yayı Sağ 2006+ (V347) (C 020)</urun_adi>
+    <uretici_kodu>C 020</uretici_kodu>
+    <tedarikci_marka>CANER</tedarikci_marka>
+    <satis_fiyati>100</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>20</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>20</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>214381</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/logosuz/r/CNR_C_020.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-CNR C 021</stok_kodu>
+    <kaynak_kodu>CNR C 021</kaynak_kodu>
+    <urun_adi>Ford Transit Arka Kaliper Gergi Yayı Sol 2006+ (V347) (C 021)</urun_adi>
+    <uretici_kodu>C 021</uretici_kodu>
+    <tedarikci_marka>CANER</tedarikci_marka>
+    <satis_fiyati>100</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>20</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>20</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>214382</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/logosuz/r/CNR_C_021.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-CNR C 640</stok_kodu>
+    <kaynak_kodu>CNR C 640</kaynak_kodu>
+    <urun_adi>Ford Transit Tavan Anteni 1993+ (Komple Tesisatlı, T12-T15) (C 640)</urun_adi>
+    <uretici_kodu>C 640</uretici_kodu>
+    <tedarikci_marka>CANER</tedarikci_marka>
+    <satis_fiyati>800</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>10</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>214414</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/logosuz/r/CNR_C_640.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-EXP GMB1304</stok_kodu>
+    <kaynak_kodu>EXP GMB1304</kaynak_kodu>
+    <urun_adi>Ford Transit Diferansiyel Kiti (T-15, DK-2304) (GMB1304)</urun_adi>
+    <uretici_kodu>DK2304</uretici_kodu>
+    <tedarikci_marka>GMB</tedarikci_marka>
+    <satis_fiyati>4500</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>5</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>5</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>215915</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/logosuz/r/EXP_GMB1304.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 1J0959455F</stok_kodu>
+    <kaynak_kodu>HMP 1J0959455F</kaynak_kodu>
+    <urun_adi>Volkswagen Golf 4 / Bora / Polo Fan Motoru Sol 1997-2004 (Akl-Bfq-Agu-Agn-Bcb-Agr 1.6-1.8-1.9 TDI) (1J0959455F)</urun_adi>
+    <uretici_kodu>82016</uretici_kodu>
+    <tedarikci_marka>HMPX-VAG</tedarikci_marka>
+    <satis_fiyati>2500</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>6</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>6</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>226126</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/logosuz/r/HMP_1J0959455F.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 1K0959455DH</stok_kodu>
+    <kaynak_kodu>HMP 1K0959455DH</kaynak_kodu>
+    <urun_adi>Volkswagen Golf 5 / Golf 6 / Jetta / Passat / Caddy Fan Motoru Sağ 2004-2013 (Cayc-Cayd-Cbza-Cbzb 1.2 TSI-1.6 TDI) (1K0959455DH)</urun_adi>
+    <uretici_kodu>906000 - 82010</uretici_kodu>
+    <tedarikci_marka>HMPX-VAG</tedarikci_marka>
+    <satis_fiyati>2000</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>1</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>1</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>226128</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/logosuz/r/HMP_1K0959455DH.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HMP 1K0959455N</stok_kodu>
+    <kaynak_kodu>HMP 1K0959455N</kaynak_kodu>
+    <urun_adi>Volkswagen Golf 5 / Golf 6 / Jetta / Caddy Fan Motoru Komple Çiftli 2004-2013 (1K0959455N)</urun_adi>
+    <uretici_kodu>JB1.130.012EY-012FR-MK - 82060</uretici_kodu>
+    <tedarikci_marka>HMPX-VAG</tedarikci_marka>
+    <satis_fiyati>7500</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>226130</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/logosuz/r/HMP_1K0959455N.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HUS 2M34 J22400 AA</stok_kodu>
+    <kaynak_kodu>HUS 2M34 J22400 AA</kaynak_kodu>
+    <urun_adi>Ford Ranger Dış Kapı Kolu Sağ 1998-2006 (Ön-Arka Nikelaj) (2M34 J22400 AA)</urun_adi>
+    <uretici_kodu>HU-MZ3542M-FR</uretici_kodu>
+    <tedarikci_marka>HUSHAN</tedarikci_marka>
+    <satis_fiyati>1000</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>164</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>164</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>229438</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/logosuz/r/HUS_2M34_J22400_AA.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HUS 2M34 J22405 AB</stok_kodu>
+    <kaynak_kodu>HUS 2M34 J22405 AB</kaynak_kodu>
+    <urun_adi>Ford Ranger Dış Kapı Kolu Sol 1998-2006 (Ön-Arka Nikelaj) (2M34 J22405 AB)</urun_adi>
+    <uretici_kodu>HU-MZ3542M-FL</uretici_kodu>
+    <tedarikci_marka>HUSHAN</tedarikci_marka>
+    <satis_fiyati>1000</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>84</stok>
+    <tedarik_durumu>Stokta</tedarik_durumu>
+    <teslim_suresi>1-2 iş günü</teslim_suresi>
+    <himpeks_stok>84</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>229439</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/logosuz/r/HUS_2M34_J22405_AB.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HUS 2M34 J22600 AB09</stok_kodu>
+    <kaynak_kodu>HUS 2M34 J22600 AB09</kaynak_kodu>
+    <urun_adi>Ford Ranger İç Kapı Açma Kolu (Ön-Arka Sağ Nikelaj) 1998-2006 (2M34 J22600 AB09)</urun_adi>
+    <uretici_kodu>HU-MZ2538MG-RH</uretici_kodu>
+    <tedarikci_marka>HUSHAN</tedarikci_marka>
+    <satis_fiyati>600</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>229440</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/logosuz/r/HUS_2M34_J22600_AB09.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HUS 2M34 J22601 AB09</stok_kodu>
+    <kaynak_kodu>HUS 2M34 J22601 AB09</kaynak_kodu>
+    <urun_adi>Ford Ranger İç Kapı Açma Kolu (Ön-Arka Sol Nikelaj) 1998-2006 (2M34 J22601 AB09)</urun_adi>
+    <uretici_kodu>HU-MZ2538MG-LH</uretici_kodu>
+    <tedarikci_marka>HUSHAN</tedarikci_marka>
+    <satis_fiyati>600</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>229441</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/logosuz/r/HUS_2M34_J22601_AB09.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HUS 2M34 J43170 AB</stok_kodu>
+    <kaynak_kodu>HUS 2M34 J43170 AB</kaynak_kodu>
+    <urun_adi>Ford Ranger Arka Kapak Açma Kolu Krom 1998-2006 (2M34 J43170 AB)</urun_adi>
+    <uretici_kodu>HU-MZ3187M-TG</uretici_kodu>
+    <tedarikci_marka>HUSHAN</tedarikci_marka>
+    <satis_fiyati>2000</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>229442</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/logosuz/r/HUS_2M34_J43170_AB.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HUS 2S61 A22600 AGZHI0</stok_kodu>
+    <kaynak_kodu>HUS 2S61 A22600 AGZHI0</kaynak_kodu>
+    <urun_adi>Ford Fiesta / Fusion İç Kapı Açma Kolu (Ön-Arka Sağ Siyah -) 2002-2012 (2S61 A22600 AGZHI0)</urun_adi>
+    <uretici_kodu>HU-FD2014A-RH</uretici_kodu>
+    <tedarikci_marka>HUSHAN</tedarikci_marka>
+    <satis_fiyati>1000</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>229443</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/logosuz/r/HUS_2S61_A22600_AGZHI0.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HUS 2S61 A22601 AGZHI0</stok_kodu>
+    <kaynak_kodu>HUS 2S61 A22601 AGZHI0</kaynak_kodu>
+    <urun_adi>Ford Fiesta / Fusion İç Kapı Açma Kolu (Ön-Arka Sol Siyah -) 2002-2012 (2S61 A22601 AGZHI0)</urun_adi>
+    <uretici_kodu>HU-FD2014A-LH</uretici_kodu>
+    <tedarikci_marka>HUSHAN</tedarikci_marka>
+    <satis_fiyati>800</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>229444</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/logosuz/r/HUS_2S61_A22601_AGZHI0.jpg</resim></resimler>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-HUS 6M34 58560 AA</stok_kodu>
+    <kaynak_kodu>HUS 6M34 58560 AA</kaynak_kodu>
+    <urun_adi>Ford Ranger Arka Cam Krikosu Sağ 1998-2012 (Elektrikli Motorsuz) (6M34 58560 AA)</urun_adi>
+    <uretici_kodu>HU-FD5547PN-RR</uretici_kodu>
+    <tedarikci_marka>HUSHAN</tedarikci_marka>
+    <satis_fiyati>2750</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>10</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>229445</himpeks_id>
+    <resimler><resim>https://raw.githubusercontent.com/hamitaksoy4427/hsa-xml/logosuz/r/HUS_6M34_58560_AA.jpg</resim></resimler>
+  </urun>
+</urunler>
