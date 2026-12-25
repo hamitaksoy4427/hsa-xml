@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Products>
+  <Product>
+    <Product_code><![CDATA[04478-12060/1]]></Product_code>
+    <Product_id>107</Product_id>
+    <Name><![CDATA[Toyota Auris Ön Fren Kaliper Tamir Takımı 2007-2013 (04478-12060)]]></Name>
+    <MainCategory><![CDATA[]]></MainCategory>
+    <MainCategory_id><![CDATA[]]></MainCategory_id>
+    <category><![CDATA[MEKANİK]]></category>
+    <Category_id><![CDATA[]]></Category_id>
+    <subCategory><![CDATA[TAMİR TAKIMI]]></subCategory>
+    <SubCategory_id><![CDATA[]]></SubCategory_id>
+    <Producercode>04478-02160</Producercode>
+    <Price>500.00</Price>
+    <Price2>416.6667</Price2>
+    <CurrencyType>TRL</CurrencyType>
+    <Tax>20</Tax>
+    <Stock>0</Stock>
+    <Brand><![CDATA[ITAQI]]></Brand>
+    <Image1><![CDATA[https://universaloto.com/foto/photos/img000107.jpg]]></Image1>
+    <Image2><![CDATA[]]></Image2>
+    <Image3><![CDATA[]]></Image3>
+    <Image4><![CDATA[]]></Image4>
+    <Image5><![CDATA[]]></Image5>
+    <Image6><![CDATA[]]></Image6>
+    <Description><![CDATA[Toyota Tamir Takım Fren Kaliper Corolla Benzin/Dizel07-13/Auris 07-13 Ön]]></Description>
+    <arac><![CDATA[TOYOTA]]></arac>
+  </Product>
+  <Product>
+    <Product_code><![CDATA[7810A063/1]]></Product_code>
+    <Product_id>8083</Product_id>
+    <Name><![CDATA[Nissan Micra Kalorifer Rezistansı 2003-2010 (7810A063)]]></Name>
+    <MainCategory><![CDATA[]]></MainCategory>
+    <MainCategory_id><![CDATA[]]></MainCategory_id>
+    <category><![CDATA[ELEKTRONİK]]></category>
+    <Category_id><![CDATA[]]></Category_id>
+    <subCategory><![CDATA[REZİDANS]]></subCategory>
+    <SubCategory_id><![CDATA[]]></SubCategory_id>
+    <Producercode>27150-AX115/27150-AX010/27761-AX010</Producercode>
+    <Price>900.00</Price>
+    <Price2>750.0000</Price2>
+    <CurrencyType>TRL</CurrencyType>
+    <Tax>20</Tax>
+    <Stock>0</Stock>
+    <Brand><![CDATA[ITAQI]]></Brand>
+    <Image1><![CDATA[https://universaloto.com/foto/photos/img008083.jpg]]></Image1>
+    <Image2><![CDATA[https://slide.universaloto.com/slides/68775609a0ca7.jpeg]]></Image2>
+    <Image3><![CDATA[https://slide.universaloto.com/slides/6877560a1b11e.jpeg]]></Image3>
+    <Image4><![CDATA[]]></Image4>
+    <Image5><![CDATA[]]></Image5>
+    <Image6><![CDATA[]]></Image6>
+    <Description><![CDATA[Mıtsubıshı Kalorifer Rezidans L200 07-14/Micra 03-10/Note 06-14]]></Description>
+    <arac><![CDATA[MITSUBISHI]]></arac>
+  </Product>
+  <Product>
+    <Product_code><![CDATA[22365-00QAK/2]]></Product_code>
+    <Product_id>21053</Product_id>
+    <Name><![CDATA[Nissan Juke Egzoz Basınç Sensörü 2010-2017 (22365-00QAK)]]></Name>
+    <MainCategory><![CDATA[]]></MainCategory>
+    <MainCategory_id><![CDATA[]]></MainCategory_id>
+    <category><![CDATA[ELEKTRONİK]]></category>
+    <Category_id><![CDATA[]]></Category_id>
+    <subCategory><![CDATA[SENSÖR ]]></subCategory>
+    <SubCategory_id><![CDATA[]]></SubCategory_id>
+    <Producercode>22365-5X00A/8200443538/82010-00764/8200443538/22760-00Q0C</Producercode>
+    <Price>1600.00</Price>
+    <Price2>1333.3333</Price2>
+    <CurrencyType>TRL</CurrencyType>
+    <Tax>20</Tax>
+    <Stock>0</Stock>
+    <Brand><![CDATA[ITAQI]]></Brand>
+    <Image1><![CDATA[https://universaloto.com/foto/photos/img021053.jpg]]></Image1>
+    <Image2><![CDATA[]]></Image2>
+    <Image3><![CDATA[]]></Image3>
+    <Image4><![CDATA[]]></Image4>
+    <Image5><![CDATA[]]></Image5>
+    <Image6><![CDATA[]]></Image6>
+    <Description><![CDATA[Nıssan Sensör Basınç Eksoz Qashqai 10-19/X-trail 10-19/Juke 10-17/Navara 10-17/Note 10-17]]></Description>
+    <arac><![CDATA[NISSAN]]></arac>
+  </Product>
+</Products>
