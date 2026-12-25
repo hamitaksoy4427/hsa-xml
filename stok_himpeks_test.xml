@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urunler>
+  <urun>
+    <stok_kodu>HMPX-605000397AA</stok_kodu>
+    <kaynak_kodu>605000397AA</kaynak_kodu>
+    <urun_adi>Chery Tiggo 7 Pro Arka Reflektör 2020+ (605000397AA)</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <tedarikci_marka>HMPX-CHERY OE</tedarikci_marka>
+    <satis_fiyati>5500</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>0</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>1042965</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-SKF-VKBA6874/1</stok_kodu>
+    <kaynak_kodu>SKF-VKBA6874</kaynak_kodu>
+    <urun_adi>Toyota Auris Tekerlek Yatak Seti 2007-2013</urun_adi>
+    <uretici_kodu>VKBA6874</uretici_kodu>
+    <tedarikci_marka>SKF</tedarikci_marka>
+    <satis_fiyati>9500</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>0</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>120036</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-SKF-VKPC91808/1</stok_kodu>
+    <kaynak_kodu>SKF-VKPC91808</kaynak_kodu>
+    <urun_adi>Toyota Corolla Su Pompası Kiti</urun_adi>
+    <uretici_kodu></uretici_kodu>
+    <tedarikci_marka>SKF</tedarikci_marka>
+    <satis_fiyati>3500</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>0</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>120991</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-SKF-VKPC91825/1</stok_kodu>
+    <kaynak_kodu>SKF-VKPC91825</kaynak_kodu>
+    <urun_adi>Toyota Corolla Devirdaim Su Pompası 2007 Sonrası</urun_adi>
+    <uretici_kodu>VKPC91825</uretici_kodu>
+    <tedarikci_marka>SKF</tedarikci_marka>
+    <satis_fiyati>4500</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>0</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>120994</himpeks_id>
+  </urun>
+  <urun>
+    <stok_kodu>HMPX-SKF-VKPC91825/2</stok_kodu>
+    <kaynak_kodu>SKF-VKPC91825</kaynak_kodu>
+    <urun_adi>Toyota Yaris Devirdaim Su Pompası</urun_adi>
+    <uretici_kodu>VKPC91825</uretici_kodu>
+    <tedarikci_marka>SKF</tedarikci_marka>
+    <satis_fiyati>4500</satis_fiyati>
+    <kdv>20</kdv>
+    <para_birimi>TL</para_birimi>
+    <stok>0</stok>
+    <tedarik_durumu>Tedarik ile getirtilir</tedarik_durumu>
+    <teslim_suresi>3-5 iş günü</teslim_suresi>
+    <himpeks_stok>0</himpeks_stok>
+    <birim>PCE</birim>
+    <himpeks_id>120994</himpeks_id>
+  </urun>
+</urunler>
